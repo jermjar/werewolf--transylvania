@@ -10,7 +10,7 @@ extends RefCounted
 #
 # NOTE - @tool because the export runs inside the editor, and the editor only
 #        runs functions (like the one below) from @tool scripts
-
+# TODO - CHANGE THIS
 const MODELS_FOLDER: String = "res://assets/models/props/"
 
 # Called by func_godot during the export, with the prop_static definition

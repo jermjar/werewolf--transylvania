@@ -2,9 +2,9 @@
 
 [ext_resource type="Resource" uid="uid://crgpdahjaj" path="res://addons/func_godot/fgd/func_godot_fgd.tres" id="1_per7a"]
 [ext_resource type="Script" uid="uid://drlmgulwbjwqu" path="res://addons/func_godot/src/fgd/func_godot_fgd_file.gd" id="1_vt2wf"]
-[ext_resource type="Resource" path="res://trenchbroom/entities/info_player_spawn.tres" id="2_player"]
-[ext_resource type="Resource" path="res://trenchbroom/entities/info_item_spawn.tres" id="3_item"]
-[ext_resource type="Resource" path="res://trenchbroom/entities/prop_static.tres" id="4_prop"]
+[ext_resource type="Resource" uid="uid://bd1dl6lhm701v" path="res://trenchbroom/entities/info_player_spawn.tres" id="2_player"]
+[ext_resource type="Resource" uid="uid://beyrbxlmvm2w6" path="res://trenchbroom/entities/info_item_spawn.tres" id="3_item"]
+[ext_resource type="Resource" uid="uid://dtsxx71c2hrdj" path="res://trenchbroom/entities/prop_static.tres" id="4_prop"]
 
 [resource]
 script = ExtResource("1_vt2wf")
