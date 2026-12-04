@@ -1,0 +1,230 @@
+[gd_scene format=3 uid="uid://deasqpf1tiqoy"]
+
+[ext_resource type="PackedScene" uid="uid://53o1svnkvg0f" path="res://assets/models/psx_mega_pack_1/Modular Structures/floor_ceiling_2.glb" id="1_1p5xq"]
+[ext_resource type="PackedScene" uid="uid://cyt6gjpqg2q0k" path="res://assets/models/psx_mega_pack_1/Modular Structures/floor_ceiling_1.glb" id="2_omrfr"]
+[ext_resource type="PackedScene" uid="uid://cogifwxotd11k" path="res://assets/models/psx_mega_pack_1/Modular Structures/floor_ceiling_3.glb" id="3_5dwl5"]
+[ext_resource type="PackedScene" uid="uid://burham2i6gond" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1.glb" id="4_jf1ac"]
+[ext_resource type="PackedScene" uid="uid://cj75oxlxn1g6" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1_1_half.glb" id="5_3f3kd"]
+[ext_resource type="PackedScene" uid="uid://dka5tjp3sipcn" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1_2_half.glb" id="6_htrhm"]
+[ext_resource type="PackedScene" uid="uid://cc3cuflhjxj8s" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1_3_half.glb" id="7_lobav"]
+[ext_resource type="PackedScene" uid="uid://dxaw4wrx2gsk0" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1_half.glb" id="8_fwegy"]
+[ext_resource type="PackedScene" uid="uid://dqvix18itmd6x" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1_plain.glb" id="9_y32ey"]
+[ext_resource type="PackedScene" uid="uid://cmw566h8cjidy" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1_tunnel_hole.glb" id="10_tf47j"]
+[ext_resource type="PackedScene" uid="uid://cllek85k2a6go" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1_tunnel_hole_1.glb" id="11_0c74s"]
+[ext_resource type="PackedScene" uid="uid://dm52sk4r66d1d" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_1_tunnel_hole_2.glb" id="12_2clf4"]
+[ext_resource type="PackedScene" uid="uid://b7sbw2gk65k18" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_2_1.glb" id="13_2e5ig"]
+[ext_resource type="PackedScene" uid="uid://c0ci6qkcdiho8" path="res://assets/models/psx_mega_pack_1/Modular Structures/wall_2_2.glb" id="14_m70pe"]
+[ext_resource type="PackedScene" uid="uid://l2r3xb0bfdjf" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_1_single.glb" id="15_5ryf4"]
+[ext_resource type="PackedScene" uid="uid://nvkvjcke6otq" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_1_single_frame_only.glb" id="16_2qp2j"]
+[ext_resource type="PackedScene" uid="uid://buehcgnmu4nal" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_1_single_no_glass.glb" id="17_h5me2"]
+[ext_resource type="PackedScene" uid="uid://5o6nooa2crpj" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_1_double.glb" id="18_r5p0y"]
+[ext_resource type="PackedScene" uid="uid://dsk1w2pu8djxq" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_1_single.glb" id="19_7a8g1"]
+[ext_resource type="PackedScene" uid="uid://bvlwx3mpwno4b" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_1_single_frame_only.glb" id="20_g1hr0"]
+[ext_resource type="PackedScene" uid="uid://bh2r0klr5rt7s" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_1_single_no_glass.glb" id="21_uyqot"]
+[ext_resource type="PackedScene" uid="uid://cgxhcqiw66gf3" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_2_double.glb" id="22_je4em"]
+[ext_resource type="PackedScene" uid="uid://cl1myfcrji4y4" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_2_single.glb" id="23_170vw"]
+[ext_resource type="PackedScene" uid="uid://cxkwjmppiqd3t" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_2_single_frame_only.glb" id="24_6pxi0"]
+[ext_resource type="PackedScene" uid="uid://6xx045o7cpj6" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_2_single_no_glass.glb" id="25_uw266"]
+[ext_resource type="PackedScene" uid="uid://dxudfuast7ahr" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_double.glb" id="26_osi6u"]
+[ext_resource type="PackedScene" uid="uid://gte2dew2nqd7" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_single.glb" id="27_rh2sx"]
+[ext_resource type="PackedScene" uid="uid://bsuhx3s8h5svn" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_single_frame_only.glb" id="28_a0iss"]
+[ext_resource type="PackedScene" uid="uid://bypj7iu04qf5c" path="res://assets/models/psx_mega_pack_1/Modular Structures/window_2_single_no_glass.glb" id="29_1nvi5"]
+
+[node name="Node3D" type="Node3D" unique_id=1747826041]
+
+[node name="Floor" type="Node3D" parent="." unique_id=667445314]
+
+[node name="floor_ceiling_22" parent="Floor" unique_id=2064981046 instance=ExtResource("1_1p5xq")]
+
+[node name="floor_ceiling_23" parent="Floor" unique_id=1514411741 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+
+[node name="floor_ceiling_24" parent="Floor" unique_id=1641776698 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="floor_ceiling_25" parent="Floor" unique_id=1454025978 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+
+[node name="floor_ceiling_26" parent="Floor" unique_id=974024957 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12)
+
+[node name="floor_ceiling_27" parent="Floor" unique_id=1665049472 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+
+[node name="floor_ceiling_28" parent="Floor" unique_id=725252970 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20)
+
+[node name="floor_ceiling_29" parent="Floor" unique_id=1616341717 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -24)
+
+[node name="floor_ceiling_30" parent="Floor" unique_id=1296824359 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -28)
+
+[node name="floor_ceiling_31" parent="Floor" unique_id=1232569387 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -32)
+
+[node name="floor_ceiling_32" parent="Floor" unique_id=2076756071 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -36)
+
+[node name="floor_ceiling_33" parent="Floor" unique_id=1884423862 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
+
+[node name="floor_ceiling_34" parent="Floor" unique_id=2133287736 instance=ExtResource("1_1p5xq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -44)
+
+[node name="floor_ceiling_12" parent="Floor" unique_id=1292751588 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 4)
+
+[node name="floor_ceiling_13" parent="Floor" unique_id=1767146099 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+
+[node name="floor_ceiling_14" parent="Floor" unique_id=818829024 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -4)
+
+[node name="floor_ceiling_15" parent="Floor" unique_id=2011416670 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -8)
+
+[node name="floor_ceiling_16" parent="Floor" unique_id=1818418092 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -12)
+
+[node name="floor_ceiling_17" parent="Floor" unique_id=1734393912 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -16)
+
+[node name="floor_ceiling_18" parent="Floor" unique_id=1682053656 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -20)
+
+[node name="floor_ceiling_19" parent="Floor" unique_id=863977540 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -24)
+
+[node name="floor_ceiling_20" parent="Floor" unique_id=1422031591 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -28)
+
+[node name="floor_ceiling_21" parent="Floor" unique_id=1115836812 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -32)
+
+[node name="floor_ceiling_35" parent="Floor" unique_id=1698373043 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -36)
+
+[node name="floor_ceiling_36" parent="Floor" unique_id=260940619 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -40)
+
+[node name="floor_ceiling_37" parent="Floor" unique_id=104152751 instance=ExtResource("2_omrfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -44)
+
+[node name="floor_ceiling_38" parent="Floor" unique_id=1157776993 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
+
+[node name="floor_ceiling_39" parent="Floor" unique_id=1123428015 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+
+[node name="floor_ceiling_40" parent="Floor" unique_id=1756792661 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+
+[node name="floor_ceiling_41" parent="Floor" unique_id=2014630599 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -8)
+
+[node name="floor_ceiling_42" parent="Floor" unique_id=49854337 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -12)
+
+[node name="floor_ceiling_43" parent="Floor" unique_id=1248240379 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -16)
+
+[node name="floor_ceiling_44" parent="Floor" unique_id=1002798443 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -20)
+
+[node name="floor_ceiling_45" parent="Floor" unique_id=1879440125 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -24)
+
+[node name="floor_ceiling_46" parent="Floor" unique_id=1880412404 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -28)
+
+[node name="floor_ceiling_47" parent="Floor" unique_id=1909422637 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -32)
+
+[node name="floor_ceiling_48" parent="Floor" unique_id=1786990339 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -36)
+
+[node name="floor_ceiling_49" parent="Floor" unique_id=532594943 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -40)
+
+[node name="floor_ceiling_50" parent="Floor" unique_id=91783817 instance=ExtResource("3_5dwl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -44)
+
+[node name="Wall" type="Node3D" parent="." unique_id=518972365]
+
+[node name="wall_12" parent="Wall" unique_id=1086394231 instance=ExtResource("4_jf1ac")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="wall_1_1_half2" parent="Wall" unique_id=1419254501 instance=ExtResource("5_3f3kd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+
+[node name="wall_1_2_half2" parent="Wall" unique_id=1438449346 instance=ExtResource("6_htrhm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="wall_1_3_half2" parent="Wall" unique_id=1773653788 instance=ExtResource("7_lobav")]
+
+[node name="wall_1_half2" parent="Wall" unique_id=733128577 instance=ExtResource("8_fwegy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="wall_1_plain2" parent="Wall" unique_id=1035552288 instance=ExtResource("9_y32ey")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="wall_1_tunnel_hole2" parent="Wall" unique_id=528564408 instance=ExtResource("10_tf47j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
+
+[node name="wall_1_tunnel_hole_12" parent="Wall" unique_id=372993096 instance=ExtResource("11_0c74s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+
+[node name="wall_1_tunnel_hole_22" parent="Wall" unique_id=1757249599 instance=ExtResource("12_2clf4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
+
+[node name="wall_2_12" parent="Wall" unique_id=794672073 instance=ExtResource("13_2e5ig")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12)
+
+[node name="wall_2_22" parent="Wall" unique_id=1783068471 instance=ExtResource("14_m70pe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14)
+
+[node name="window_1_single2" parent="Wall" unique_id=1529537507 instance=ExtResource("15_5ryf4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+
+[node name="window_1_single_frame_only2" parent="Wall" unique_id=1997675433 instance=ExtResource("16_2qp2j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -18)
+
+[node name="window_1_single_no_glass2" parent="Wall" unique_id=193160217 instance=ExtResource("17_h5me2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20)
+
+[node name="window_2_1_double2" parent="Wall" unique_id=1655515223 instance=ExtResource("18_r5p0y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -22)
+
+[node name="window_2_1_single2" parent="Wall" unique_id=841149477 instance=ExtResource("19_7a8g1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -24)
+
+[node name="window_2_1_single_frame_only2" parent="Wall" unique_id=1483719234 instance=ExtResource("20_g1hr0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -26)
+
+[node name="window_2_1_single_no_glass2" parent="Wall" unique_id=1211809080 instance=ExtResource("21_uyqot")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -28)
+
+[node name="window_2_2_double2" parent="Wall" unique_id=767088193 instance=ExtResource("22_je4em")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -30)
+
+[node name="window_2_2_single2" parent="Wall" unique_id=1469226658 instance=ExtResource("23_170vw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -32)
+
+[node name="window_2_2_single_frame_only2" parent="Wall" unique_id=1523106394 instance=ExtResource("24_6pxi0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -34)
+
+[node name="window_2_2_single_no_glass2" parent="Wall" unique_id=364672608 instance=ExtResource("25_uw266")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -36)
+
+[node name="window_2_double2" parent="Wall" unique_id=2011450602 instance=ExtResource("26_osi6u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -38)
+
+[node name="window_2_single2" parent="Wall" unique_id=1353356734 instance=ExtResource("27_rh2sx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
+
+[node name="window_2_single_frame_only2" parent="Wall" unique_id=1222102562 instance=ExtResource("28_a0iss")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -42)
+
+[node name="window_2_single_no_glass2" parent="Wall" unique_id=2032745263 instance=ExtResource("29_1nvi5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -44)
