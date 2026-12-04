@@ -237,6 +237,318 @@
 [ext_resource type="PackedScene" uid="uid://c7v7mhorbrkdm" path="res://assets/models/psx_mega_pack_2/Modular Props/metal_fence_hr_2.glb" id="235_6k33i"]
 [ext_resource type="PackedScene" uid="uid://b8qn6vt2ter34" path="res://assets/models/psx_mega_pack_2/Modular Props/metal_fence_hr_2_tall.glb" id="236_qvghd"]
 [ext_resource type="PackedScene" uid="uid://idve3v3rv5f4" path="res://assets/models/psx_mega_pack_2/Modular Props/ladder_hr_1_long.glb" id="237_dv4jy"]
+[ext_resource type="PackedScene" uid="uid://b3bt3e6mtusvv" path="res://assets/models/psx_mega_pack_2/Buildings/garage_hl_1.glb" id="238_xmu1b"]
+[ext_resource type="PackedScene" uid="uid://db1834gui80kr" path="res://assets/models/psx_mega_pack_2/Buildings/garage_hl_2.glb" id="239_5ua4p"]
+[ext_resource type="PackedScene" uid="uid://v8ej4hba35bq" path="res://assets/models/psx_mega_pack_2/Buildings/garage_hm_1.glb" id="240_i3nhs"]
+[ext_resource type="PackedScene" uid="uid://cmusnwg37fjkg" path="res://assets/models/psx_mega_pack_2/Buildings/garage_hm_2.glb" id="241_da7u1"]
+[ext_resource type="PackedScene" uid="uid://bxj7ocbw6pdr6" path="res://assets/models/psx_mega_pack_2/Buildings/garages_block_hr_1.glb" id="242_f4jwa"]
+[ext_resource type="PackedScene" uid="uid://cxyuyyq3pbu78" path="res://assets/models/psx_mega_pack_2/Buildings/shed_ax_1.glb" id="243_pr25i"]
+[ext_resource type="PackedScene" uid="uid://7f0mcm0prrvr" path="res://assets/models/psx_mega_pack_2/Buildings/shed_ax_2.glb" id="244_ssb7k"]
+[ext_resource type="PackedScene" uid="uid://dbbouhi1j4426" path="res://assets/models/psx_mega_pack_2/Buildings/shed_ax_3.glb" id="245_1q8vw"]
+[ext_resource type="PackedScene" uid="uid://bc7tc8ujlkyv5" path="res://assets/models/psx_mega_pack_2/Buildings/shed_ax_4.glb" id="246_1jqog"]
+[ext_resource type="PackedScene" uid="uid://dy7wvekfcukm" path="res://assets/models/psx_mega_pack_2/Buildings/warehouse_mx_1.glb" id="247_eben2"]
+[ext_resource type="PackedScene" uid="uid://bcaoi8lxx8f8j" path="res://assets/models/psx_mega_pack_2/Buildings/warehouse_mx_2.glb" id="248_y3s17"]
+[ext_resource type="PackedScene" uid="uid://dahpo5730pfws" path="res://assets/models/psx_mega_pack_2/Buildings/warehouse_mx_3.glb" id="249_vqud3"]
+[ext_resource type="PackedScene" uid="uid://cauqecm1flsby" path="res://assets/models/psx_mega_pack_2/Buildings/warehouse_mx_4.glb" id="250_dplb0"]
+[ext_resource type="PackedScene" uid="uid://bt4u36cot7ij0" path="res://assets/models/psx_mega_pack_2/Buildings/warehouse_mx_4_1.glb" id="251_q72q6"]
+[ext_resource type="PackedScene" uid="uid://b7d3mivmxsi57" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_1.glb" id="252_ftm5f"]
+[ext_resource type="PackedScene" uid="uid://7cat7ieknck6" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_1_0.glb" id="253_kvimn"]
+[ext_resource type="PackedScene" uid="uid://c0a3namraeqqr" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_1_1.glb" id="254_5gv4l"]
+[ext_resource type="PackedScene" uid="uid://bsfnl7yg7h26p" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_1_2.glb" id="255_yh1pn"]
+[ext_resource type="PackedScene" uid="uid://g1o2ykmtrnlh" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_1_3.glb" id="256_dsrv5"]
+[ext_resource type="PackedScene" uid="uid://ch3y55mq2duda" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_2.glb" id="257_tgk2t"]
+[ext_resource type="PackedScene" uid="uid://bss00dfrf2hsd" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_2_0.glb" id="258_1xxxr"]
+[ext_resource type="PackedScene" uid="uid://bb1wnrcdvltm3" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_2_1.glb" id="259_k4tx3"]
+[ext_resource type="PackedScene" uid="uid://mfyanav83n57" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_2_2.glb" id="260_hqqvr"]
+[ext_resource type="PackedScene" uid="uid://0an03xkrm6bj" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_2_3.glb" id="261_xig0r"]
+[ext_resource type="PackedScene" uid="uid://diiix4y63iscr" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_3.glb" id="262_k5w5a"]
+[ext_resource type="PackedScene" uid="uid://c7t0newl74n0a" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_3_0.glb" id="263_yhbya"]
+[ext_resource type="PackedScene" uid="uid://h3xtppbtdtd2" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_3_1.glb" id="264_atf08"]
+[ext_resource type="PackedScene" uid="uid://c10b3m3lrhyw" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_3_2.glb" id="265_060wu"]
+[ext_resource type="PackedScene" uid="uid://c05s8g46hu0xg" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_3_3.glb" id="266_5wja5"]
+[ext_resource type="PackedScene" uid="uid://bm0t5p7uh1ijh" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_4.glb" id="267_ov0ke"]
+[ext_resource type="PackedScene" uid="uid://be5f5u3yq4cgm" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_4_0.glb" id="268_i6s8j"]
+[ext_resource type="PackedScene" uid="uid://d1il1stmlnspt" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_4_1.glb" id="269_e2a5w"]
+[ext_resource type="PackedScene" uid="uid://coanmd6e26tq3" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_4_2.glb" id="270_4yqwm"]
+[ext_resource type="PackedScene" uid="uid://3pqk1la406af" path="res://assets/models/psx_mega_pack_2/Debris & Misc/brick_mx_4_3.glb" id="271_hlvie"]
+[ext_resource type="PackedScene" uid="uid://ckb05mdyyigbp" path="res://assets/models/psx_mega_pack_2/Debris & Misc/bricks_stacked_mx_1.glb" id="272_gp0hv"]
+[ext_resource type="PackedScene" uid="uid://d3due5h8fepev" path="res://assets/models/psx_mega_pack_2/Debris & Misc/bricks_stacked_mx_1_0.glb" id="273_ceak3"]
+[ext_resource type="PackedScene" uid="uid://bb25fyor0n8ir" path="res://assets/models/psx_mega_pack_2/Debris & Misc/bricks_stacked_mx_2.glb" id="274_iigc6"]
+[ext_resource type="PackedScene" uid="uid://bitvapxtasn6j" path="res://assets/models/psx_mega_pack_2/Debris & Misc/bricks_stacked_mx_2_0.glb" id="275_dyo34"]
+[ext_resource type="PackedScene" uid="uid://11ee6gmtbwve" path="res://assets/models/psx_mega_pack_2/Debris & Misc/bricks_stacked_mx_3.glb" id="276_65obc"]
+[ext_resource type="PackedScene" uid="uid://b3nt8514h1ale" path="res://assets/models/psx_mega_pack_2/Debris & Misc/bricks_stacked_mx_3_0.glb" id="277_hmr54"]
+[ext_resource type="PackedScene" uid="uid://bgx1lwq8k1i5t" path="res://assets/models/psx_mega_pack_2/Debris & Misc/bricks_stacked_mx_4.glb" id="278_yr1bn"]
+[ext_resource type="PackedScene" uid="uid://dd7kjh31eq5oo" path="res://assets/models/psx_mega_pack_2/Debris & Misc/bricks_stacked_mx_4_0.glb" id="279_4t42a"]
+[ext_resource type="PackedScene" uid="uid://c2ak3fsmsny2p" path="res://assets/models/psx_mega_pack_2/Debris & Misc/debris_bricks_mx_1.glb" id="280_agjp3"]
+[ext_resource type="PackedScene" uid="uid://8yl4ynhxjs7p" path="res://assets/models/psx_mega_pack_2/Debris & Misc/debris_bricks_mx_1_0.glb" id="281_oh7sh"]
+[ext_resource type="PackedScene" uid="uid://dsi2ra1sqrwb2" path="res://assets/models/psx_mega_pack_2/Debris & Misc/debris_bricks_mx_2.glb" id="282_05kvw"]
+[ext_resource type="PackedScene" uid="uid://b8oeocjsaq7nq" path="res://assets/models/psx_mega_pack_2/Debris & Misc/debris_bricks_mx_2_0.glb" id="283_r7dyt"]
+[ext_resource type="PackedScene" uid="uid://bwsi8gesagbo5" path="res://assets/models/psx_mega_pack_2/Debris & Misc/gravel_pile_hr_1.glb" id="284_gsrik"]
+[ext_resource type="PackedScene" uid="uid://dpnnt75frak2m" path="res://assets/models/psx_mega_pack_2/Debris & Misc/gravel_pile_hr_2.glb" id="285_hrmos"]
+[ext_resource type="PackedScene" uid="uid://dkkol5elxygj1" path="res://assets/models/psx_mega_pack_2/Decals/graffiti_mx_1.glb" id="286_qpbv4"]
+[ext_resource type="PackedScene" uid="uid://7l1ep2e40amq" path="res://assets/models/psx_mega_pack_2/Decals/graffiti_mx_2.glb" id="287_w65hm"]
+[ext_resource type="PackedScene" uid="uid://yhiq2j07j4hf" path="res://assets/models/psx_mega_pack_2/Decals/graffiti_mx_4.glb" id="288_gvicp"]
+[ext_resource type="PackedScene" uid="uid://fntopxsshdhs" path="res://assets/models/psx_mega_pack_2/Decals/graffiti_mx_5.glb" id="289_bfr8s"]
+[ext_resource type="PackedScene" uid="uid://dtuij4p1w7fjg" path="res://assets/models/psx_mega_pack_2/Decals/poster_cx_11.glb" id="290_w2vlb"]
+[ext_resource type="PackedScene" uid="uid://bbk81ljc8wyqg" path="res://assets/models/psx_mega_pack_2/Decals/poster_cx_12.glb" id="291_e7d0g"]
+[ext_resource type="PackedScene" uid="uid://cnt87rnr212ld" path="res://assets/models/psx_mega_pack_2/Decals/poster_cx_13.glb" id="292_dq3i5"]
+[ext_resource type="PackedScene" uid="uid://cdlur3s33iru1" path="res://assets/models/psx_mega_pack_2/Decals/poster_cx_15.glb" id="293_c3lwk"]
+[ext_resource type="PackedScene" uid="uid://cdgclckmdu8rd" path="res://assets/models/psx_mega_pack_2/Decals/poster_cx_16.glb" id="294_o6nl7"]
+[ext_resource type="PackedScene" uid="uid://cuoovf3vkqylv" path="res://assets/models/psx_mega_pack_2/Decals/poster_cx_4.glb" id="295_vvdq0"]
+[ext_resource type="PackedScene" uid="uid://c16s6njl6ph0k" path="res://assets/models/psx_mega_pack_2/Decals/poster_cx_5.glb" id="296_bdlky"]
+[ext_resource type="PackedScene" uid="uid://chnx3r1wxtubn" path="res://assets/models/psx_mega_pack_2/Decals/poster_cx_9.glb" id="297_ceuho"]
+[ext_resource type="PackedScene" uid="uid://dk2kmt2x38y5c" path="res://assets/models/psx_mega_pack_2/Doors & Gates/door_hr_12.glb" id="298_4t2f8"]
+[ext_resource type="PackedScene" uid="uid://dv5m1by6q0i5m" path="res://assets/models/psx_mega_pack_2/Doors & Gates/door_hr_13.glb" id="299_kmx8u"]
+[ext_resource type="PackedScene" uid="uid://co5iv22s15ltb" path="res://assets/models/psx_mega_pack_2/Doors & Gates/door_hr_14.glb" id="300_3j0wa"]
+[ext_resource type="PackedScene" uid="uid://dnsvk0vij225u" path="res://assets/models/psx_mega_pack_2/Doors & Gates/door_hr_6.glb" id="301_ti34b"]
+[ext_resource type="PackedScene" uid="uid://8hek4eqp02u7" path="res://assets/models/psx_mega_pack_2/Doors & Gates/door_hr_8.glb" id="302_rheww"]
+[ext_resource type="PackedScene" uid="uid://dcee0vgdkc6lu" path="res://assets/models/psx_mega_pack_2/Doors & Gates/gate_1.glb" id="303_ivoc4"]
+[ext_resource type="PackedScene" uid="uid://yv0jirwu0sxc" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/cage_mx_1.glb" id="304_p5ukl"]
+[ext_resource type="PackedScene" uid="uid://ddsl17xdom4ud" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/chimney_a_1.glb" id="305_k550g"]
+[ext_resource type="PackedScene" uid="uid://dip5b2d42m3o3" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/chimney_a_1_1.glb" id="306_dlw55"]
+[ext_resource type="PackedScene" uid="uid://dixld8hpcakhg" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/chimney_a_2.glb" id="307_qxe16"]
+[ext_resource type="PackedScene" uid="uid://pgli5w08nmlt" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/chimney_a_2_1.glb" id="308_psj16"]
+[ext_resource type="PackedScene" uid="uid://cdnofeoko216v" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/chimney_a_3.glb" id="309_vv5ye"]
+[ext_resource type="PackedScene" uid="uid://bkggg34msh56c" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/chimney_a_3_1.glb" id="310_xnss5"]
+[ext_resource type="PackedScene" uid="uid://c2el8xaf1ptre" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/chimney_a_4.glb" id="311_wobuh"]
+[ext_resource type="PackedScene" uid="uid://b6xx7vd1li64i" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/chimney_a_4_1.glb" id="312_oyan5"]
+[ext_resource type="PackedScene" uid="uid://yptrjcp2rnc8" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/distillery_mx_1.glb" id="313_7ttra"]
+[ext_resource type="PackedScene" uid="uid://cuqll3x04ubty" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/electrical_equipment_1.glb" id="314_lu5u4"]
+[ext_resource type="PackedScene" uid="uid://cnoiewugjuat4" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/electrical_equipment_2.glb" id="315_k2f85"]
+[ext_resource type="PackedScene" uid="uid://c0awyu7n3d44q" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/machinery_mx_1.glb" id="316_s7onn"]
+[ext_resource type="PackedScene" uid="uid://btorewkuqyeku" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/pipe_ax_1.glb" id="317_gmqxc"]
+[ext_resource type="PackedScene" uid="uid://br0fjrh2sgftu" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/pipes_hr_1.glb" id="318_mum6j"]
+[ext_resource type="PackedScene" uid="uid://bhnnuplky43ip" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/pipes_hr_1_elbow_1.glb" id="319_vkv2s"]
+[ext_resource type="PackedScene" uid="uid://bx8yafafcnjyh" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/pipes_hr_1_horizontal_middle_1.glb" id="320_c1wkq"]
+[ext_resource type="PackedScene" uid="uid://bp6wngfa36e7" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/pipes_hr_1_horizontal_middle_2.glb" id="321_ujmaj"]
+[ext_resource type="PackedScene" uid="uid://cx7cxq8w0my3" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/pipes_hr_1_vertical_end_1.glb" id="322_o030n"]
+[ext_resource type="PackedScene" uid="uid://dsyr8yc7xttyc" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/pipes_hr_1_vertical_end_2.glb" id="323_ccr3i"]
+[ext_resource type="PackedScene" uid="uid://b6ip2vaeesow" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/portal_mx_1.glb" id="324_5mvgb"]
+[ext_resource type="PackedScene" uid="uid://bdniq83uqc2mv" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/rainwater_downpipe_hl_1_end.glb" id="325_k81gt"]
+[ext_resource type="PackedScene" uid="uid://cynuafgqy1odr" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/rainwater_downpipe_hl_1_middle.glb" id="326_ste7y"]
+[ext_resource type="PackedScene" uid="uid://8rkc1tnl2x8v" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/rainwater_pipe_hl_1_end_1.glb" id="327_n77qv"]
+[ext_resource type="PackedScene" uid="uid://c57n0l65s777" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/rainwater_pipe_hl_1_end_2.glb" id="328_tgjgm"]
+[ext_resource type="PackedScene" uid="uid://nhxl31nry7fs" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/rainwater_pipe_hl_1_middle.glb" id="329_fdapu"]
+[ext_resource type="PackedScene" uid="uid://ci7tgfwx5eieh" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/rainwater_pipe_hl_1_singular.glb" id="330_5axhk"]
+[ext_resource type="PackedScene" uid="uid://40jwl3xvrfua" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_1.glb" id="331_qqi6t"]
+[ext_resource type="PackedScene" uid="uid://f4d16l8ewmri" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_1_1.glb" id="332_glbe2"]
+[ext_resource type="PackedScene" uid="uid://c4bhskewyt33p" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_1_2.glb" id="333_e63gf"]
+[ext_resource type="PackedScene" uid="uid://dteicl6l7pkvl" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_1_hollow_1.glb" id="334_xmqsu"]
+[ext_resource type="PackedScene" uid="uid://bgk4t4y25f0qs" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_1_hollow_1_1.glb" id="335_040nw"]
+[ext_resource type="PackedScene" uid="uid://d2bapq5vg5hu3" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_1_hollow_1_2.glb" id="336_w5x5h"]
+[ext_resource type="PackedScene" uid="uid://xvw1eqd21h55" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_2.glb" id="337_kja0q"]
+[ext_resource type="PackedScene" uid="uid://c41rrskh405p8" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_2_1.glb" id="338_fw22i"]
+[ext_resource type="PackedScene" uid="uid://oo1in2jltcxu" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/shipping_container_mx_2_2.glb" id="339_d2y7s"]
+[ext_resource type="PackedScene" uid="uid://cepfrmjm6igot" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/storage_tank_mx_1.glb" id="340_dyseo"]
+[ext_resource type="PackedScene" uid="uid://c7wlqij2vv4jv" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/tank_system_mx_1.glb" id="341_6rgyw"]
+[ext_resource type="PackedScene" uid="uid://cgpyw8tggwmqi" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/test_machine_mx_1.glb" id="342_hmm0v"]
+[ext_resource type="PackedScene" uid="uid://5t3tjihxvduv" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_holder_hr_large_1.glb" id="343_f6fvr"]
+[ext_resource type="PackedScene" uid="uid://qyrbschlg7i5" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_holder_hr_large_1_1.glb" id="344_ks34i"]
+[ext_resource type="PackedScene" uid="uid://diejeqwvds0ya" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_holder_hr_small_1.glb" id="345_wq8r0"]
+[ext_resource type="PackedScene" uid="uid://dweqp7pc56ec6" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_holder_hr_small_1_1.glb" id="346_ltgyf"]
+[ext_resource type="PackedScene" uid="uid://cah4ve44fyqjm" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_1.glb" id="347_s27b4"]
+[ext_resource type="PackedScene" uid="uid://dhbq53usrpiei" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_2.glb" id="348_2rq23"]
+[ext_resource type="PackedScene" uid="uid://bgjh33al1nhqm" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_2_1.glb" id="349_05hcm"]
+[ext_resource type="PackedScene" uid="uid://c3i6xgbwh3dw6" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_2_2.glb" id="350_10blt"]
+[ext_resource type="PackedScene" uid="uid://c2gjeva3rwdh" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_3.glb" id="351_nl0hq"]
+[ext_resource type="PackedScene" uid="uid://bpuy6lqudghu6" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_3_1.glb" id="352_64bhy"]
+[ext_resource type="PackedScene" uid="uid://c3mv3wxpbo68o" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_3_2.glb" id="353_poa5v"]
+[ext_resource type="PackedScene" uid="uid://bep3cwd1qsh0y" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_4.glb" id="354_k4psa"]
+[ext_resource type="PackedScene" uid="uid://b8nrkgldi1wde" path="res://assets/models/psx_mega_pack_2/Large Props & Machinery/wires_hr_5.glb" id="355_nd7wo"]
+[ext_resource type="PackedScene" uid="uid://kehufsvj3uvc" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_1_a_off.glb" id="356_rplfw"]
+[ext_resource type="PackedScene" uid="uid://wnrtuo3hj3uv" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_1_a_on.glb" id="357_hi7r2"]
+[ext_resource type="PackedScene" uid="uid://vwgxhsiytpdp" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_1_b_off.glb" id="358_alk3m"]
+[ext_resource type="PackedScene" uid="uid://dvelqywcibrsu" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_1_b_on.glb" id="359_8i526"]
+[ext_resource type="PackedScene" uid="uid://da3ajs7ln7014" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_2_off.glb" id="360_dl3l1"]
+[ext_resource type="PackedScene" uid="uid://d2xtm6lk88g50" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_2_on.glb" id="361_ql4f8"]
+[ext_resource type="PackedScene" uid="uid://dffxbc3pm8d3u" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_3_off.glb" id="362_mb1sm"]
+[ext_resource type="PackedScene" uid="uid://do0e7vg6sd571" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_3_on.glb" id="363_83rle"]
+[ext_resource type="PackedScene" uid="uid://cfojjeof8iowr" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_4_off.glb" id="364_p8tqe"]
+[ext_resource type="PackedScene" uid="uid://dwl2663ktqbh7" path="res://assets/models/psx_mega_pack_2/Light Sources/lamp_mx_4_on.glb" id="365_docg5"]
+[ext_resource type="PackedScene" uid="uid://cthmiqalhqhwl" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_1.glb" id="366_lfqci"]
+[ext_resource type="PackedScene" uid="uid://bq6ul6j6ms7l6" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_1_1.glb" id="367_yfikw"]
+[ext_resource type="PackedScene" uid="uid://bu2ms5tgsgmij" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_2.glb" id="368_m7fjb"]
+[ext_resource type="PackedScene" uid="uid://v3l0xy66ldqq" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_2_1.glb" id="369_c230j"]
+[ext_resource type="PackedScene" uid="uid://cdrrli48lviax" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_3.glb" id="370_jpvbi"]
+[ext_resource type="PackedScene" uid="uid://bdk535aa6sf1j" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_3_1.glb" id="371_krug7"]
+[ext_resource type="PackedScene" uid="uid://ueg6vy0f5dvv" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_4.glb" id="372_vsyjq"]
+[ext_resource type="PackedScene" uid="uid://chmd7xgxduoa4" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_5.glb" id="373_eleb3"]
+[ext_resource type="PackedScene" uid="uid://sd2dh5hr1anl" path="res://assets/models/psx_mega_pack_2/Masks/mask_mx_5_1.glb" id="374_g3uv0"]
+[ext_resource type="PackedScene" uid="uid://cgg6vgr220vwi" path="res://assets/models/psx_mega_pack_2/Props/ancient_artifact_mx_1.glb" id="375_gvtyj"]
+[ext_resource type="PackedScene" uid="uid://t2m7tsiqa14y" path="res://assets/models/psx_mega_pack_2/Props/baking_soda_1.glb" id="376_1ma2t"]
+[ext_resource type="PackedScene" uid="uid://cm1tbdesqfxfj" path="res://assets/models/psx_mega_pack_2/Props/ball_bearing_mx_1_1_large.glb" id="377_6m8om"]
+[ext_resource type="PackedScene" uid="uid://dk7to86gt10x0" path="res://assets/models/psx_mega_pack_2/Props/ball_bearing_mx_1_1_small.glb" id="378_uv03d"]
+[ext_resource type="PackedScene" uid="uid://bceiljbgx3m0o" path="res://assets/models/psx_mega_pack_2/Props/ball_bearing_mx_1_2_large.glb" id="379_67t2p"]
+[ext_resource type="PackedScene" uid="uid://d171dt2nekihf" path="res://assets/models/psx_mega_pack_2/Props/ball_bearing_mx_1_2_small.glb" id="380_vyx3d"]
+[ext_resource type="PackedScene" uid="uid://1xswqguulhes" path="res://assets/models/psx_mega_pack_2/Props/ball_bearing_mx_1_large.glb" id="381_fj8cm"]
+[ext_resource type="PackedScene" uid="uid://bmnyo0t5qxvx2" path="res://assets/models/psx_mega_pack_2/Props/ball_bearing_mx_1_small.glb" id="382_3adfv"]
+[ext_resource type="PackedScene" uid="uid://curcbwytqn1r6" path="res://assets/models/psx_mega_pack_2/Props/bench_mx_1.glb" id="383_tfnj4"]
+[ext_resource type="PackedScene" uid="uid://c23iabdf6h6si" path="res://assets/models/psx_mega_pack_2/Props/bench_mx_1_1.glb" id="384_q6mke"]
+[ext_resource type="PackedScene" uid="uid://8otewgc8njk6" path="res://assets/models/psx_mega_pack_2/Props/bench_mx_1_2.glb" id="385_bxn68"]
+[ext_resource type="PackedScene" uid="uid://dib2hsxsh7kc0" path="res://assets/models/psx_mega_pack_2/Props/bolt_mx_1.glb" id="386_lw7aw"]
+[ext_resource type="PackedScene" uid="uid://devt1irn6un8" path="res://assets/models/psx_mega_pack_2/Props/bolt_mx_1_1.glb" id="387_dy5ss"]
+[ext_resource type="PackedScene" uid="uid://bv81xa5nml0or" path="res://assets/models/psx_mega_pack_2/Props/bucket_mx_1.glb" id="388_eyb02"]
+[ext_resource type="PackedScene" uid="uid://sl8gpbgyadq6" path="res://assets/models/psx_mega_pack_2/Props/bucket_mx_2.glb" id="389_p0pwn"]
+[ext_resource type="PackedScene" uid="uid://7x657v0viyi2" path="res://assets/models/psx_mega_pack_2/Props/bucket_mx_3.glb" id="390_4kpi0"]
+[ext_resource type="PackedScene" uid="uid://3len8nqnpjas" path="res://assets/models/psx_mega_pack_2/Props/cardboard_box_1.glb" id="391_cscb6"]
+[ext_resource type="PackedScene" uid="uid://d1oclo5nh1ehh" path="res://assets/models/psx_mega_pack_2/Props/cardboard_box_2.glb" id="392_sdtnm"]
+[ext_resource type="PackedScene" uid="uid://cjm5g5m5o0uf7" path="res://assets/models/psx_mega_pack_2/Props/cement_bag_mp_1.glb" id="393_0yxjc"]
+[ext_resource type="PackedScene" uid="uid://cmaxeq6mbypre" path="res://assets/models/psx_mega_pack_2/Props/cement_bags_mp_1_pallet_1.glb" id="394_jrghe"]
+[ext_resource type="PackedScene" uid="uid://n0ffqqsiv316" path="res://assets/models/psx_mega_pack_2/Props/cement_bags_mp_1_pallet_2.glb" id="395_1ffcl"]
+[ext_resource type="PackedScene" uid="uid://jk42i2v4yok8" path="res://assets/models/psx_mega_pack_2/Props/concrete_block_mx_1.glb" id="396_jf4lk"]
+[ext_resource type="PackedScene" uid="uid://b8vss5u6kf2jk" path="res://assets/models/psx_mega_pack_2/Props/first_aid_kit_hr_1.glb" id="397_ty2fq"]
+[ext_resource type="PackedScene" uid="uid://cqsdkiohyk4jr" path="res://assets/models/psx_mega_pack_2/Props/first_aid_kit_hr_2.glb" id="398_vevkd"]
+[ext_resource type="PackedScene" uid="uid://dw85dtuo8hwik" path="res://assets/models/psx_mega_pack_2/Props/first_aid_kit_hr_2_1.glb" id="399_xghy0"]
+[ext_resource type="PackedScene" uid="uid://d2bv1e78002qc" path="res://assets/models/psx_mega_pack_2/Props/fish_mx_1.glb" id="400_fxnwt"]
+[ext_resource type="PackedScene" uid="uid://bffreuhrm6b7k" path="res://assets/models/psx_mega_pack_2/Props/fishing_hook_mx_1.glb" id="401_hd8pb"]
+[ext_resource type="PackedScene" uid="uid://utdhlaqovi2v" path="res://assets/models/psx_mega_pack_2/Props/fishing_hook_mx_2.glb" id="402_7qkhi"]
+[ext_resource type="PackedScene" uid="uid://cold6v4jediam" path="res://assets/models/psx_mega_pack_2/Props/gas_cylinder_mx_1.glb" id="403_ikjco"]
+[ext_resource type="PackedScene" uid="uid://cslmske72wi7d" path="res://assets/models/psx_mega_pack_2/Props/gear_mx_1.glb" id="404_4oyda"]
+[ext_resource type="PackedScene" uid="uid://8ytfr7yfnni" path="res://assets/models/psx_mega_pack_2/Props/gear_mx_2.glb" id="405_irc4s"]
+[ext_resource type="PackedScene" uid="uid://dm4gepnshox14" path="res://assets/models/psx_mega_pack_2/Props/gear_mx_3.glb" id="406_4t7ly"]
+[ext_resource type="PackedScene" uid="uid://6dtkogeyeo2j" path="res://assets/models/psx_mega_pack_2/Props/gear_mx_4.glb" id="407_dm1bd"]
+[ext_resource type="PackedScene" uid="uid://xebdo0jablv5" path="res://assets/models/psx_mega_pack_2/Props/gear_mx_5.glb" id="408_8jv0x"]
+[ext_resource type="PackedScene" uid="uid://c0x5kj6u2kr5k" path="res://assets/models/psx_mega_pack_2/Props/gear_mx_6.glb" id="409_70pnc"]
+[ext_resource type="PackedScene" uid="uid://c3fm4bffyuhs0" path="res://assets/models/psx_mega_pack_2/Props/glass_bottle_mx_1.glb" id="410_x348m"]
+[ext_resource type="PackedScene" uid="uid://be1aipocvxb7j" path="res://assets/models/psx_mega_pack_2/Props/glass_bottle_mx_2.glb" id="411_ullb3"]
+[ext_resource type="PackedScene" uid="uid://bh2icoa72gl1" path="res://assets/models/psx_mega_pack_2/Props/glass_bottle_mx_3.glb" id="412_7dvlb"]
+[ext_resource type="PackedScene" uid="uid://dmv51dt888vmm" path="res://assets/models/psx_mega_pack_2/Props/handheld_fm_radio_etx_1.glb" id="413_vn02y"]
+[ext_resource type="PackedScene" uid="uid://c4hgwetglh2i3" path="res://assets/models/psx_mega_pack_2/Props/hanging_shelf_mx_1.glb" id="414_3eabu"]
+[ext_resource type="PackedScene" uid="uid://bniw4qoxswwea" path="res://assets/models/psx_mega_pack_2/Props/hanging_shelf_mx_1_1.glb" id="415_koxku"]
+[ext_resource type="PackedScene" uid="uid://dqpvvyus4vypg" path="res://assets/models/psx_mega_pack_2/Props/hanging_shelf_mx_2.glb" id="416_jtbf8"]
+[ext_resource type="PackedScene" uid="uid://c8qs8g732348h" path="res://assets/models/psx_mega_pack_2/Props/hanging_shelf_mx_2_1.glb" id="417_tcnsa"]
+[ext_resource type="PackedScene" uid="uid://bmi1e6lmsqdod" path="res://assets/models/psx_mega_pack_2/Props/hanging_shelf_mx_3.glb" id="418_88qpg"]
+[ext_resource type="PackedScene" uid="uid://sadercy3lwgu" path="res://assets/models/psx_mega_pack_2/Props/hanging_shelf_mx_3_1.glb" id="419_vnm48"]
+[ext_resource type="PackedScene" uid="uid://b34pbw3m66jtr" path="res://assets/models/psx_mega_pack_2/Props/hexagon_nut_mx_1.glb" id="420_ectpr"]
+[ext_resource type="PackedScene" uid="uid://ejnudvjrlvwn" path="res://assets/models/psx_mega_pack_2/Props/hexagon_nut_mx_2.glb" id="421_carwe"]
+[ext_resource type="PackedScene" uid="uid://cmf5s06oje48t" path="res://assets/models/psx_mega_pack_2/Props/hexagon_nut_mx_2_1.glb" id="422_mwavv"]
+[ext_resource type="PackedScene" uid="uid://c60548yxoc2o" path="res://assets/models/psx_mega_pack_2/Props/jam_jar_mp_1_medium.glb" id="423_2b752"]
+[ext_resource type="PackedScene" uid="uid://cwpijdevgj4ba" path="res://assets/models/psx_mega_pack_2/Props/jam_jar_mp_1_small.glb" id="424_07in1"]
+[ext_resource type="PackedScene" uid="uid://8waltojv5b6a" path="res://assets/models/psx_mega_pack_2/Props/jerrycan_mx_1.glb" id="425_baxod"]
+[ext_resource type="PackedScene" uid="uid://ba7q5vikscjlx" path="res://assets/models/psx_mega_pack_2/Props/ladder_hr_1_short.glb" id="426_2s2i1"]
+[ext_resource type="PackedScene" uid="uid://c0gjaslaa2l0" path="res://assets/models/psx_mega_pack_2/Props/luggage_mp_1.glb" id="427_3iu7t"]
+[ext_resource type="PackedScene" uid="uid://bfcwpw7rohkif" path="res://assets/models/psx_mega_pack_2/Props/mail_box_mx_1.glb" id="428_opvls"]
+[ext_resource type="PackedScene" uid="uid://y122rgp2taht" path="res://assets/models/psx_mega_pack_2/Props/mail_box_mx_1_1.glb" id="429_ut7tu"]
+[ext_resource type="PackedScene" uid="uid://bwhqjgjr2bljy" path="res://assets/models/psx_mega_pack_2/Props/map_mx_1.glb" id="430_533wk"]
+[ext_resource type="PackedScene" uid="uid://du405ig5b44yx" path="res://assets/models/psx_mega_pack_2/Props/metal_barrel_hr_1.glb" id="431_rny1f"]
+[ext_resource type="PackedScene" uid="uid://b60sxjtvvsjdk" path="res://assets/models/psx_mega_pack_2/Props/metal_barrel_hr_2.glb" id="432_7p3ck"]
+[ext_resource type="PackedScene" uid="uid://umjp0o8bd0mm" path="res://assets/models/psx_mega_pack_2/Props/metal_barrel_hr_3.glb" id="433_vvhnh"]
+[ext_resource type="PackedScene" uid="uid://n7uuld2jjn8b" path="res://assets/models/psx_mega_pack_2/Props/metal_barrel_hr_4.glb" id="434_y72fg"]
+[ext_resource type="PackedScene" uid="uid://b6s8imdu0v6w" path="res://assets/models/psx_mega_pack_2/Props/metal_barrel_hr_4_1.glb" id="435_1hjt4"]
+[ext_resource type="PackedScene" uid="uid://bqo24jguld3f3" path="res://assets/models/psx_mega_pack_2/Props/old_mattress_mx_1.glb" id="436_jat6i"]
+[ext_resource type="PackedScene" uid="uid://bm1okbmrdwbe4" path="res://assets/models/psx_mega_pack_2/Props/package_hr_1.glb" id="437_gw8kv"]
+[ext_resource type="PackedScene" uid="uid://c5svnxnegf2lu" path="res://assets/models/psx_mega_pack_2/Props/paint_can_mx_1.glb" id="438_fyxcq"]
+[ext_resource type="PackedScene" uid="uid://de4xkna7tuvn8" path="res://assets/models/psx_mega_pack_2/Props/pickles_jar_mp_1_medium.glb" id="439_4ghh8"]
+[ext_resource type="PackedScene" uid="uid://bh76loxrg2bl6" path="res://assets/models/psx_mega_pack_2/Props/pickles_jar_mp_1_small.glb" id="440_ffgu5"]
+[ext_resource type="PackedScene" uid="uid://crpxws0f4g2em" path="res://assets/models/psx_mega_pack_2/Props/pipe_e_1.glb" id="441_wgntf"]
+[ext_resource type="PackedScene" uid="uid://uiqh5bccsd71" path="res://assets/models/psx_mega_pack_2/Props/pipe_e_2.glb" id="442_grer5"]
+[ext_resource type="PackedScene" uid="uid://t3jiieqy2yeh" path="res://assets/models/psx_mega_pack_2/Props/pipe_e_3.glb" id="443_x8wul"]
+[ext_resource type="PackedScene" uid="uid://dj8d8y1cfoj8e" path="res://assets/models/psx_mega_pack_2/Props/pipe_mx_1.glb" id="444_oxekv"]
+[ext_resource type="PackedScene" uid="uid://dck5m6jqismeq" path="res://assets/models/psx_mega_pack_2/Props/pipe_mx_2.glb" id="445_6v8yh"]
+[ext_resource type="PackedScene" uid="uid://dgryod343lad" path="res://assets/models/psx_mega_pack_2/Props/plastic_bottle_mx_1.glb" id="446_nf4p8"]
+[ext_resource type="PackedScene" uid="uid://hhu1t04rwxwp" path="res://assets/models/psx_mega_pack_2/Props/plastic_bottle_mx_1_dirty.glb" id="447_a6hj7"]
+[ext_resource type="PackedScene" uid="uid://di7n4s3sgowc3" path="res://assets/models/psx_mega_pack_2/Props/plastic_bottle_mx_1_dirty_squashed.glb" id="448_5q20i"]
+[ext_resource type="PackedScene" uid="uid://cm5x17uo4d6fj" path="res://assets/models/psx_mega_pack_2/Props/saw_blade_1.glb" id="449_jo8jk"]
+[ext_resource type="PackedScene" uid="uid://bsyhji5nii244" path="res://assets/models/psx_mega_pack_2/Props/scrap_metal_mx_1.glb" id="450_qntcb"]
+[ext_resource type="PackedScene" uid="uid://5b27c0oi244i" path="res://assets/models/psx_mega_pack_2/Props/scrap_metal_mx_1_1.glb" id="451_4r3t8"]
+[ext_resource type="PackedScene" uid="uid://dp3wchdf3ncib" path="res://assets/models/psx_mega_pack_2/Props/scrap_metal_mx_1_2.glb" id="452_mh7xo"]
+[ext_resource type="PackedScene" uid="uid://b2u8mmoqn8nsl" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_1.glb" id="453_pjnki"]
+[ext_resource type="PackedScene" uid="uid://comsvtsyyid2h" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_2.glb" id="454_ky2qx"]
+[ext_resource type="PackedScene" uid="uid://dol8ca7yeen0v" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_3.glb" id="455_2ad7r"]
+[ext_resource type="PackedScene" uid="uid://dm2k08oa6v5sr" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_3_1.glb" id="456_d3c43"]
+[ext_resource type="PackedScene" uid="uid://cnqayte5ax58g" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_4.glb" id="457_wuds8"]
+[ext_resource type="PackedScene" uid="uid://gro74adcxg5y" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_4_1.glb" id="458_v7gy6"]
+[ext_resource type="PackedScene" uid="uid://dv0mjfgm0367h" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_5.glb" id="459_2hwqn"]
+[ext_resource type="PackedScene" uid="uid://cdij85k0g8s1n" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_5_1.glb" id="460_nrn27"]
+[ext_resource type="PackedScene" uid="uid://dfoawlxhhqlty" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_5_2.glb" id="461_yxxaq"]
+[ext_resource type="PackedScene" uid="uid://bsuwv6iayl6k8" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_6.glb" id="462_dj47w"]
+[ext_resource type="PackedScene" uid="uid://c155qqq1dwkn8" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_6_1.glb" id="463_acxwo"]
+[ext_resource type="PackedScene" uid="uid://bh8265me8hx8c" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_6_2.glb" id="464_6fdnh"]
+[ext_resource type="PackedScene" uid="uid://b4lxm1pum0dy4" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_7.glb" id="465_hm6dy"]
+[ext_resource type="PackedScene" uid="uid://cxdfqqbbjvr4i" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_8.glb" id="466_3u0wk"]
+[ext_resource type="PackedScene" uid="uid://2mlocbkclfxw" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_8_1.glb" id="467_8dv60"]
+[ext_resource type="PackedScene" uid="uid://bo4oibmbs0drg" path="res://assets/models/psx_mega_pack_2/Props/shelf_mx_8_2.glb" id="468_tlcgk"]
+[ext_resource type="PackedScene" uid="uid://bbfev7ujhovsj" path="res://assets/models/psx_mega_pack_2/Props/soap_mx_1.glb" id="469_ndwcb"]
+[ext_resource type="PackedScene" uid="uid://ddoc5dlbpinnn" path="res://assets/models/psx_mega_pack_2/Props/soap_mx_2.glb" id="470_8u1lv"]
+[ext_resource type="PackedScene" uid="uid://drg0ah7a1gq5n" path="res://assets/models/psx_mega_pack_2/Props/speaker_mx_1.glb" id="471_q4l3s"]
+[ext_resource type="PackedScene" uid="uid://rpnhsn8ml5xm" path="res://assets/models/psx_mega_pack_2/Props/speaker_mx_1_2.glb" id="472_as185"]
+[ext_resource type="PackedScene" uid="uid://b5oqtajajjsfn" path="res://assets/models/psx_mega_pack_2/Props/spring_mx_1_large.glb" id="473_g7k0k"]
+[ext_resource type="PackedScene" uid="uid://bttsyro8mie0h" path="res://assets/models/psx_mega_pack_2/Props/spring_mx_1_small.glb" id="474_oaw4n"]
+[ext_resource type="PackedScene" uid="uid://c5guddpfkskvk" path="res://assets/models/psx_mega_pack_2/Props/stand_mx_1.glb" id="475_v23kw"]
+[ext_resource type="PackedScene" uid="uid://bpwatettakjt2" path="res://assets/models/psx_mega_pack_2/Props/stand_mx_2.glb" id="476_kh6jt"]
+[ext_resource type="PackedScene" uid="uid://ckd2u5ve4ioq6" path="res://assets/models/psx_mega_pack_2/Props/stool_mx_1.glb" id="477_86xx8"]
+[ext_resource type="PackedScene" uid="uid://hj7tsxhe6db0" path="res://assets/models/psx_mega_pack_2/Props/stool_mx_1_1.glb" id="478_mmxlk"]
+[ext_resource type="PackedScene" uid="uid://dgd80udhsvvn" path="res://assets/models/psx_mega_pack_2/Props/stool_mx_1_2.glb" id="479_5eb1d"]
+[ext_resource type="PackedScene" uid="uid://dw0os5y0yrgh6" path="res://assets/models/psx_mega_pack_2/Props/tire_1.glb" id="480_r0ych"]
+[ext_resource type="PackedScene" uid="uid://bg5urdg860orx" path="res://assets/models/psx_mega_pack_2/Props/tire_2.glb" id="481_06w0i"]
+[ext_resource type="PackedScene" uid="uid://4jmfp7401jxx" path="res://assets/models/psx_mega_pack_2/Props/toolbox_mx_1.glb" id="482_lujhl"]
+[ext_resource type="PackedScene" uid="uid://dg6t58s5boenm" path="res://assets/models/psx_mega_pack_2/Props/wooden_barrel_1.glb" id="483_7ybby"]
+[ext_resource type="PackedScene" uid="uid://bih6d66lu3lto" path="res://assets/models/psx_mega_pack_2/Props/wooden_board_1.glb" id="484_8imc6"]
+[ext_resource type="PackedScene" uid="uid://b4wd7xmghugns" path="res://assets/models/psx_mega_pack_2/Props/wooden_board_2.glb" id="485_dm3pm"]
+[ext_resource type="PackedScene" uid="uid://b7pwmbhvi6c1v" path="res://assets/models/psx_mega_pack_2/Props/wooden_board_3.glb" id="486_xk1vk"]
+[ext_resource type="PackedScene" uid="uid://dry737fj608xw" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_1.glb" id="487_0y7bb"]
+[ext_resource type="PackedScene" uid="uid://c363teoq4tt5t" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_2_a.glb" id="488_akrau"]
+[ext_resource type="PackedScene" uid="uid://cxq4fb85bgpt" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_2_b.glb" id="489_gryoo"]
+[ext_resource type="PackedScene" uid="uid://7avovcjki28" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_2_c.glb" id="490_4xoxl"]
+[ext_resource type="PackedScene" uid="uid://bc6bh1aot0pnc" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_3.glb" id="491_202ty"]
+[ext_resource type="PackedScene" uid="uid://dhxorvqgu5rya" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_2.glb" id="492_1coe0"]
+[ext_resource type="PackedScene" uid="uid://c6wlugyp7dp61" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_2_1.glb" id="493_rpkhl"]
+[ext_resource type="PackedScene" uid="uid://blc82iitrcgxa" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_2_2.glb" id="494_ehjdg"]
+[ext_resource type="PackedScene" uid="uid://xbsfb4md2ldf" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_3.glb" id="495_7u53x"]
+[ext_resource type="PackedScene" uid="uid://drmijfvl31jj6" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_3_1.glb" id="496_d2r3g"]
+[ext_resource type="PackedScene" uid="uid://cbr2wu8m2g8gh" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_3_2.glb" id="497_bvbmh"]
+[ext_resource type="PackedScene" uid="uid://ul1j8p5lsms8" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_4.glb" id="498_ca7y0"]
+[ext_resource type="PackedScene" uid="uid://c1fumgp3ir22w" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_4_1.glb" id="499_xghp4"]
+[ext_resource type="PackedScene" uid="uid://bbs8emahgo5yx" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_4_2.glb" id="500_3wucp"]
+[ext_resource type="PackedScene" uid="uid://cum718i0kxx8l" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_5.glb" id="501_6bt2y"]
+[ext_resource type="PackedScene" uid="uid://fgwkusrdgv1b" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_5_1.glb" id="502_dh2db"]
+[ext_resource type="PackedScene" uid="uid://beghgpcplu2nb" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_5_2.glb" id="503_xw3eo"]
+[ext_resource type="PackedScene" uid="uid://cu11nycjgtnpf" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_6.glb" id="504_3g803"]
+[ext_resource type="PackedScene" uid="uid://c16t4dgt3svu1" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_6_1.glb" id="505_hjc3p"]
+[ext_resource type="PackedScene" uid="uid://ccwnermo2i33y" path="res://assets/models/psx_mega_pack_2/Props/wooden_crate_hx_6_2.glb" id="506_5abn7"]
+[ext_resource type="PackedScene" uid="uid://bcrawus8wlu83" path="res://assets/models/psx_mega_pack_2/Props/wooden_plank_1.glb" id="507_h7u0s"]
+[ext_resource type="PackedScene" uid="uid://bp2g6bjfrcgiy" path="res://assets/models/psx_mega_pack_2/Props/wooden_plank_2.glb" id="508_oj85t"]
+[ext_resource type="PackedScene" uid="uid://2k2t15yjw0kh" path="res://assets/models/psx_mega_pack_2/Props/wooden_plank_3.glb" id="509_87jd7"]
+[ext_resource type="PackedScene" uid="uid://dp6lcvfr7b3u0" path="res://assets/models/psx_mega_pack_2/Props/wooden_plank_4.glb" id="510_ftqjm"]
+[ext_resource type="PackedScene" uid="uid://d0tp7paqcqdwd" path="res://assets/models/psx_mega_pack_2/Props/wooden_plank_5.glb" id="511_yocof"]
+[ext_resource type="PackedScene" uid="uid://b1aavtul7lq82" path="res://assets/models/psx_mega_pack_2/Structures/boiler_hx_4.glb" id="512_q78wq"]
+[ext_resource type="PackedScene" uid="uid://d4edpcw3xwhtr" path="res://assets/models/psx_mega_pack_2/Structures/platform_mx_1.glb" id="513_134fb"]
+[ext_resource type="PackedScene" uid="uid://1h2xmj35gto2" path="res://assets/models/psx_mega_pack_2/Structures/rusty_crowbar_mx_1.glb" id="514_02jc7"]
+[ext_resource type="PackedScene" uid="uid://dv3p2xw4huejt" path="res://assets/models/psx_mega_pack_2/Structures/rusty_crowbar_mx_1_1.glb" id="515_s25xf"]
+[ext_resource type="PackedScene" uid="uid://uh0je7y165b" path="res://assets/models/psx_mega_pack_2/Structures/warehouse_hl_1.glb" id="516_y2dho"]
+[ext_resource type="PackedScene" uid="uid://xl073tndwpww" path="res://assets/models/psx_mega_pack_2/Structures/warehouse_hl_1_frame_piece.glb" id="517_dogtn"]
+[ext_resource type="PackedScene" uid="uid://28j4q8syoxx0" path="res://assets/models/psx_mega_pack_2/Structures/water_tower_hm_1.glb" id="518_om5qw"]
+[ext_resource type="PackedScene" uid="uid://d3udnl4aocibo" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/allen_key_mx_1.glb" id="519_k7osp"]
+[ext_resource type="PackedScene" uid="uid://bued7ljxi5j40" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/axe_mx_1.glb" id="520_pstn8"]
+[ext_resource type="PackedScene" uid="uid://cfc1o1itnl3ki" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/axe_mx_1_1.glb" id="521_8ef0y"]
+[ext_resource type="PackedScene" uid="uid://cw7hy0d7fvuxd" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/baseball_bat_mx_1.glb" id="522_eddcq"]
+[ext_resource type="PackedScene" uid="uid://r553sna0hs0h" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/baseball_bat_mx_2.glb" id="523_2cfb4"]
+[ext_resource type="PackedScene" uid="uid://bsarfkwddia2w" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/cell_phone_hammer_mx_1.glb" id="524_skrsr"]
+[ext_resource type="PackedScene" uid="uid://b5wshvl5nbftu" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/flare_mx_1.glb" id="525_k3dip"]
+[ext_resource type="PackedScene" uid="uid://c0elb4slkfnvy" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/flare_mx_1_used.glb" id="526_jwrrg"]
+[ext_resource type="PackedScene" uid="uid://cyr7wu4clrd1a" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/glass_bottle_mx_3_broken.glb" id="527_08kql"]
+[ext_resource type="PackedScene" uid="uid://cg8ubge3ibs3j" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/hammer_mx_1.glb" id="528_k20a8"]
+[ext_resource type="PackedScene" uid="uid://bglyi1x1wrbaa" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/hammer_mx_1_1.glb" id="529_mjavl"]
+[ext_resource type="PackedScene" uid="uid://irf0h00g7fey" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/hammer_mx_2.glb" id="530_bcjnj"]
+[ext_resource type="PackedScene" uid="uid://62uetpfx5j7k" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/hammer_mx_2_1.glb" id="531_61uq5"]
+[ext_resource type="PackedScene" uid="uid://ramy1lcv2702" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/machete_mx_1.glb" id="532_0hl13"]
+[ext_resource type="PackedScene" uid="uid://dqe4x78sqxoff" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/makeshift_melee_mx_1.glb" id="533_a56df"]
+[ext_resource type="PackedScene" uid="uid://nt7x8goa86u6" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/melee_cross_mx_1.glb" id="534_hkkwo"]
+[ext_resource type="PackedScene" uid="uid://c0a1ya3l2r4q7" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/melee_fish_skewer_mx_1.glb" id="535_eyycs"]
+[ext_resource type="PackedScene" uid="uid://cwwu77k1d1k87" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/melee_stale_baguette_mx_1.glb" id="536_qyj07"]
+[ext_resource type="PackedScene" uid="uid://ci51pkmgc1uy4" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/misc_tool_mx_1.glb" id="537_0lvnq"]
+[ext_resource type="PackedScene" uid="uid://h55qh28uu810" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/misc_tool_mx_2.glb" id="538_n0jw3"]
+[ext_resource type="PackedScene" uid="uid://ckbytlcuu3mmi" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/misc_tool_mx_3.glb" id="539_droh0"]
+[ext_resource type="PackedScene" uid="uid://2kmupmqbm3ib" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/misc_tool_mx_5.glb" id="540_v1s1r"]
+[ext_resource type="PackedScene" uid="uid://daa060llfatxa" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/paint_brush_mr_1.glb" id="541_r04ch"]
+[ext_resource type="PackedScene" uid="uid://bw6sdbv8cc6cq" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/pick_axe_mx_1.glb" id="542_xihbv"]
+[ext_resource type="PackedScene" uid="uid://dk2v6afu1r07m" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/pipe_melee_mx_1.glb" id="543_bsk8v"]
+[ext_resource type="PackedScene" uid="uid://ck0qi26sfrajf" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/rolling_pin_mx_1.glb" id="544_vpb5l"]
+[ext_resource type="PackedScene" uid="uid://bm24iv21xbpcj" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/rubber_hammer_mx_1.glb" id="545_3diqu"]
+[ext_resource type="PackedScene" uid="uid://bynflu6aiptu3" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/shovel_mx_1.glb" id="546_u6661"]
+[ext_resource type="PackedScene" uid="uid://xs2pcfvolsfq" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/sickle_mx_1.glb" id="547_6knoh"]
+[ext_resource type="PackedScene" uid="uid://pm852mtjw7hr" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/wrench_mx_1.glb" id="548_8rgf2"]
+[ext_resource type="PackedScene" uid="uid://cm4q81l6012h6" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/wrench_mx_2.glb" id="549_i2nxm"]
 
 [node name="Node3D" type="Node3D" unique_id=1144203627]
 
@@ -1345,3 +1657,1264 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 258, 0, -30)
 
 [node name="ladder_hr_1_long" parent="Ladders" unique_id=2077730191 instance=ExtResource("237_dv4jy")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 265, 8.1, 6)
+
+[node name="Props Area" type="Node3D" parent="." unique_id=1883018800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -72)
+
+[node name="Floor" type="Node3D" parent="Props Area" unique_id=1439779807]
+
+[node name="asphalt_hr_1_large_1" parent="Props Area/Floor" unique_id=935717972 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
+
+[node name="asphalt_hr_1_large_2" parent="Props Area/Floor" unique_id=1776938069 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -12)
+
+[node name="asphalt_hr_1_large_3" parent="Props Area/Floor" unique_id=256566857 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -24)
+
+[node name="asphalt_hr_1_large_4" parent="Props Area/Floor" unique_id=956933708 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -36)
+
+[node name="asphalt_hr_1_large_5" parent="Props Area/Floor" unique_id=714335084 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -48)
+
+[node name="asphalt_hr_1_large_6" parent="Props Area/Floor" unique_id=1003777613 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="asphalt_hr_1_large_7" parent="Props Area/Floor" unique_id=1648597735 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -12)
+
+[node name="asphalt_hr_1_large_8" parent="Props Area/Floor" unique_id=1811458556 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -24)
+
+[node name="asphalt_hr_1_large_9" parent="Props Area/Floor" unique_id=524503782 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -36)
+
+[node name="asphalt_hr_1_large_10" parent="Props Area/Floor" unique_id=400361514 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -48)
+
+[node name="asphalt_hr_1_large_11" parent="Props Area/Floor" unique_id=525598466 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
+
+[node name="asphalt_hr_1_large_12" parent="Props Area/Floor" unique_id=1206117604 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -12)
+
+[node name="asphalt_hr_1_large_13" parent="Props Area/Floor" unique_id=1863552583 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -24)
+
+[node name="asphalt_hr_1_large_14" parent="Props Area/Floor" unique_id=63548723 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -36)
+
+[node name="asphalt_hr_1_large_15" parent="Props Area/Floor" unique_id=779851311 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -48)
+
+[node name="asphalt_hr_1_large_16" parent="Props Area/Floor" unique_id=857782157 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, 0)
+
+[node name="asphalt_hr_1_large_17" parent="Props Area/Floor" unique_id=611505843 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -12)
+
+[node name="asphalt_hr_1_large_18" parent="Props Area/Floor" unique_id=345105334 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -24)
+
+[node name="asphalt_hr_1_large_19" parent="Props Area/Floor" unique_id=99326398 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -36)
+
+[node name="asphalt_hr_1_large_20" parent="Props Area/Floor" unique_id=301557755 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -48)
+
+[node name="asphalt_hr_1_large_21" parent="Props Area/Floor" unique_id=178122543 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, 0)
+
+[node name="asphalt_hr_1_large_22" parent="Props Area/Floor" unique_id=200058033 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, -12)
+
+[node name="asphalt_hr_1_large_23" parent="Props Area/Floor" unique_id=101251861 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, -24)
+
+[node name="asphalt_hr_1_large_24" parent="Props Area/Floor" unique_id=1785537698 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, -36)
+
+[node name="asphalt_hr_1_large_25" parent="Props Area/Floor" unique_id=33957411 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, -48)
+
+[node name="asphalt_hr_1_large_26" parent="Props Area/Floor" unique_id=258228183 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54, 0, 0)
+
+[node name="asphalt_hr_1_large_27" parent="Props Area/Floor" unique_id=1842444837 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54, 0, -12)
+
+[node name="asphalt_hr_1_large_28" parent="Props Area/Floor" unique_id=894322606 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54, 0, -24)
+
+[node name="asphalt_hr_1_large_29" parent="Props Area/Floor" unique_id=1384293099 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54, 0, -36)
+
+[node name="asphalt_hr_1_large_30" parent="Props Area/Floor" unique_id=1379901792 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54, 0, -48)
+
+[node name="asphalt_hr_1_large_31" parent="Props Area/Floor" unique_id=391465648 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, 0)
+
+[node name="asphalt_hr_1_large_32" parent="Props Area/Floor" unique_id=2071734849 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, -12)
+
+[node name="asphalt_hr_1_large_33" parent="Props Area/Floor" unique_id=132036986 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, -24)
+
+[node name="asphalt_hr_1_large_34" parent="Props Area/Floor" unique_id=419603516 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, -36)
+
+[node name="asphalt_hr_1_large_35" parent="Props Area/Floor" unique_id=1216346247 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, -48)
+
+[node name="asphalt_hr_1_large_36" parent="Props Area/Floor" unique_id=359667197 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78, 0, 0)
+
+[node name="asphalt_hr_1_large_37" parent="Props Area/Floor" unique_id=1847597910 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78, 0, -12)
+
+[node name="asphalt_hr_1_large_38" parent="Props Area/Floor" unique_id=1710578374 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78, 0, -24)
+
+[node name="asphalt_hr_1_large_39" parent="Props Area/Floor" unique_id=569885540 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78, 0, -36)
+
+[node name="asphalt_hr_1_large_40" parent="Props Area/Floor" unique_id=1682152524 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78, 0, -48)
+
+[node name="asphalt_hr_1_large_41" parent="Props Area/Floor" unique_id=1641843106 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, 0)
+
+[node name="asphalt_hr_1_large_42" parent="Props Area/Floor" unique_id=1725716868 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, -12)
+
+[node name="asphalt_hr_1_large_43" parent="Props Area/Floor" unique_id=2130625658 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, -24)
+
+[node name="asphalt_hr_1_large_44" parent="Props Area/Floor" unique_id=2129578452 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, -36)
+
+[node name="asphalt_hr_1_large_45" parent="Props Area/Floor" unique_id=1978664998 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, -48)
+
+[node name="asphalt_hr_1_large_46" parent="Props Area/Floor" unique_id=2065552043 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 102, 0, 0)
+
+[node name="asphalt_hr_1_large_47" parent="Props Area/Floor" unique_id=1474139146 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 102, 0, -12)
+
+[node name="asphalt_hr_1_large_48" parent="Props Area/Floor" unique_id=1836907364 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 102, 0, -24)
+
+[node name="asphalt_hr_1_large_49" parent="Props Area/Floor" unique_id=1174546136 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 102, 0, -36)
+
+[node name="asphalt_hr_1_large_50" parent="Props Area/Floor" unique_id=1519116900 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 102, 0, -48)
+
+[node name="asphalt_hr_1_large_51" parent="Props Area/Floor" unique_id=563485537 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 0, 0)
+
+[node name="asphalt_hr_1_large_52" parent="Props Area/Floor" unique_id=1141568362 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 0, -12)
+
+[node name="asphalt_hr_1_large_53" parent="Props Area/Floor" unique_id=1919260639 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 0, -24)
+
+[node name="asphalt_hr_1_large_54" parent="Props Area/Floor" unique_id=964944981 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 0, -36)
+
+[node name="asphalt_hr_1_large_55" parent="Props Area/Floor" unique_id=604172978 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 0, -48)
+
+[node name="asphalt_hr_1_large_56" parent="Props Area/Floor" unique_id=1057969022 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126, 0, 0)
+
+[node name="asphalt_hr_1_large_57" parent="Props Area/Floor" unique_id=389663111 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126, 0, -12)
+
+[node name="asphalt_hr_1_large_58" parent="Props Area/Floor" unique_id=283600147 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126, 0, -24)
+
+[node name="asphalt_hr_1_large_59" parent="Props Area/Floor" unique_id=597862805 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126, 0, -36)
+
+[node name="asphalt_hr_1_large_60" parent="Props Area/Floor" unique_id=1896224132 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126, 0, -48)
+
+[node name="asphalt_hr_1_large_61" parent="Props Area/Floor" unique_id=1010164808 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138, 0, 0)
+
+[node name="asphalt_hr_1_large_62" parent="Props Area/Floor" unique_id=928812289 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138, 0, -12)
+
+[node name="asphalt_hr_1_large_63" parent="Props Area/Floor" unique_id=1555182740 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138, 0, -24)
+
+[node name="asphalt_hr_1_large_64" parent="Props Area/Floor" unique_id=970110700 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138, 0, -36)
+
+[node name="asphalt_hr_1_large_65" parent="Props Area/Floor" unique_id=1398134659 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138, 0, -48)
+
+[node name="asphalt_hr_1_large_66" parent="Props Area/Floor" unique_id=225926925 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, 0)
+
+[node name="asphalt_hr_1_large_67" parent="Props Area/Floor" unique_id=936639251 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, -12)
+
+[node name="asphalt_hr_1_large_68" parent="Props Area/Floor" unique_id=684769890 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, -24)
+
+[node name="asphalt_hr_1_large_69" parent="Props Area/Floor" unique_id=341572020 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, -36)
+
+[node name="asphalt_hr_1_large_70" parent="Props Area/Floor" unique_id=1667774419 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, -48)
+
+[node name="asphalt_hr_1_large_71" parent="Props Area/Floor" unique_id=439517963 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 162, 0, 0)
+
+[node name="asphalt_hr_1_large_72" parent="Props Area/Floor" unique_id=684400981 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 162, 0, -12)
+
+[node name="asphalt_hr_1_large_73" parent="Props Area/Floor" unique_id=1909867026 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 162, 0, -24)
+
+[node name="asphalt_hr_1_large_74" parent="Props Area/Floor" unique_id=1225678511 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 162, 0, -36)
+
+[node name="asphalt_hr_1_large_75" parent="Props Area/Floor" unique_id=211712653 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 162, 0, -48)
+
+[node name="asphalt_hr_1_large_76" parent="Props Area/Floor" unique_id=636522025 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 174, 0, 0)
+
+[node name="asphalt_hr_1_large_77" parent="Props Area/Floor" unique_id=469660709 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 174, 0, -12)
+
+[node name="asphalt_hr_1_large_78" parent="Props Area/Floor" unique_id=183332754 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 174, 0, -24)
+
+[node name="asphalt_hr_1_large_79" parent="Props Area/Floor" unique_id=2052203440 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 174, 0, -36)
+
+[node name="asphalt_hr_1_large_80" parent="Props Area/Floor" unique_id=846426979 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 174, 0, -48)
+
+[node name="asphalt_hr_1_large_81" parent="Props Area/Floor" unique_id=1227558269 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, 0)
+
+[node name="asphalt_hr_1_large_82" parent="Props Area/Floor" unique_id=722218050 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -12)
+
+[node name="asphalt_hr_1_large_83" parent="Props Area/Floor" unique_id=1667534398 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -24)
+
+[node name="asphalt_hr_1_large_84" parent="Props Area/Floor" unique_id=565656813 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -36)
+
+[node name="asphalt_hr_1_large_85" parent="Props Area/Floor" unique_id=2125772670 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -48)
+
+[node name="asphalt_hr_1_large_86" parent="Props Area/Floor" unique_id=1387187292 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, 0)
+
+[node name="asphalt_hr_1_large_87" parent="Props Area/Floor" unique_id=158565671 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -12)
+
+[node name="asphalt_hr_1_large_88" parent="Props Area/Floor" unique_id=951119397 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -24)
+
+[node name="asphalt_hr_1_large_89" parent="Props Area/Floor" unique_id=962590317 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -36)
+
+[node name="asphalt_hr_1_large_90" parent="Props Area/Floor" unique_id=1126648804 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -48)
+
+[node name="asphalt_hr_1_large_91" parent="Props Area/Floor" unique_id=151039013 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 210, 0, 0)
+
+[node name="asphalt_hr_1_large_92" parent="Props Area/Floor" unique_id=1848591716 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 210, 0, -12)
+
+[node name="asphalt_hr_1_large_93" parent="Props Area/Floor" unique_id=2146589713 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 210, 0, -24)
+
+[node name="asphalt_hr_1_large_94" parent="Props Area/Floor" unique_id=178364231 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 210, 0, -36)
+
+[node name="asphalt_hr_1_large_95" parent="Props Area/Floor" unique_id=1474046300 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 210, 0, -48)
+
+[node name="asphalt_hr_1_large_96" parent="Props Area/Floor" unique_id=1353298262 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222, 0, 0)
+
+[node name="asphalt_hr_1_large_97" parent="Props Area/Floor" unique_id=756248955 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222, 0, -12)
+
+[node name="asphalt_hr_1_large_98" parent="Props Area/Floor" unique_id=566739087 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222, 0, -24)
+
+[node name="asphalt_hr_1_large_99" parent="Props Area/Floor" unique_id=1343995753 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222, 0, -36)
+
+[node name="asphalt_hr_1_large_100" parent="Props Area/Floor" unique_id=1883200895 instance=ExtResource("1_b2khk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222, 0, -48)
+
+[node name="Buildings" type="Node3D" parent="Props Area" unique_id=2098626926]
+
+[node name="garage_hl_1" parent="Props Area/Buildings" unique_id=581071977 instance=ExtResource("238_xmu1b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0, 1)
+
+[node name="garage_hl_2" parent="Props Area/Buildings" unique_id=1879039341 instance=ExtResource("239_5ua4p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, -9.5)
+
+[node name="garage_hm_1" parent="Props Area/Buildings" unique_id=1356486964 instance=ExtResource("240_i3nhs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0, -19.5)
+
+[node name="garage_hm_2" parent="Props Area/Buildings" unique_id=432957067 instance=ExtResource("241_da7u1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, -29.5)
+
+[node name="garages_block_hr_1" parent="Props Area/Buildings" unique_id=1422905297 instance=ExtResource("242_f4jwa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -39.5)
+
+[node name="shed_ax_1" parent="Props Area/Buildings" unique_id=1943928338 instance=ExtResource("243_pr25i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 3)
+
+[node name="shed_ax_2" parent="Props Area/Buildings" unique_id=103110885 instance=ExtResource("244_ssb7k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -3.5)
+
+[node name="shed_ax_3" parent="Props Area/Buildings" unique_id=847980724 instance=ExtResource("245_1q8vw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -8.5)
+
+[node name="shed_ax_4" parent="Props Area/Buildings" unique_id=1298594750 instance=ExtResource("246_1jqog")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -13.5)
+
+[node name="warehouse_mx_1" parent="Props Area/Buildings" unique_id=1469402325 instance=ExtResource("247_eben2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -27)
+
+[node name="warehouse_mx_2" parent="Props Area/Buildings" unique_id=1315421011 instance=ExtResource("248_y3s17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, -3.5)
+
+[node name="warehouse_mx_3" parent="Props Area/Buildings" unique_id=2008552731 instance=ExtResource("249_vqud3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, -25)
+
+[node name="warehouse_mx_4" parent="Props Area/Buildings" unique_id=485813331 instance=ExtResource("250_dplb0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.8, 0, -8)
+
+[node name="warehouse_mx_4_1" parent="Props Area/Buildings" unique_id=484003698 instance=ExtResource("251_q72q6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8, 0, -8)
+
+[node name="Debris & Misc" type="Node3D" parent="Props Area" unique_id=1694787383]
+
+[node name="brick_mx_1" parent="Props Area/Debris & Misc" unique_id=672135012 instance=ExtResource("252_ftm5f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, 5.5)
+
+[node name="brick_mx_1_0" parent="Props Area/Debris & Misc" unique_id=132207628 instance=ExtResource("253_kvimn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, 3.5)
+
+[node name="brick_mx_1_1" parent="Props Area/Debris & Misc" unique_id=1255936306 instance=ExtResource("254_5gv4l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.99, 0, 1.5)
+
+[node name="brick_mx_1_2" parent="Props Area/Debris & Misc" unique_id=1977688538 instance=ExtResource("255_yh1pn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -0.5)
+
+[node name="brick_mx_1_3" parent="Props Area/Debris & Misc" unique_id=457524761 instance=ExtResource("256_dsrv5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.99, 0, -2.5)
+
+[node name="brick_mx_2" parent="Props Area/Debris & Misc" unique_id=279838790 instance=ExtResource("257_tgk2t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -4.5)
+
+[node name="brick_mx_2_0" parent="Props Area/Debris & Misc" unique_id=93830169 instance=ExtResource("258_1xxxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -6.5)
+
+[node name="brick_mx_2_1" parent="Props Area/Debris & Misc" unique_id=2072810627 instance=ExtResource("259_k4tx3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.99, 0, -8.5)
+
+[node name="brick_mx_2_2" parent="Props Area/Debris & Misc" unique_id=1874229616 instance=ExtResource("260_hqqvr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -10.5)
+
+[node name="brick_mx_2_3" parent="Props Area/Debris & Misc" unique_id=1394714150 instance=ExtResource("261_xig0r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.99, 0, -12.5)
+
+[node name="brick_mx_3" parent="Props Area/Debris & Misc" unique_id=656707939 instance=ExtResource("262_k5w5a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -14.5)
+
+[node name="brick_mx_3_0" parent="Props Area/Debris & Misc" unique_id=1085945712 instance=ExtResource("263_yhbya")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -16.5)
+
+[node name="brick_mx_3_1" parent="Props Area/Debris & Misc" unique_id=1376293578 instance=ExtResource("264_atf08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.99, 0, -18.5)
+
+[node name="brick_mx_3_2" parent="Props Area/Debris & Misc" unique_id=800515259 instance=ExtResource("265_060wu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -20.5)
+
+[node name="brick_mx_3_3" parent="Props Area/Debris & Misc" unique_id=487784409 instance=ExtResource("266_5wja5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.99, 0, -22.5)
+
+[node name="brick_mx_4" parent="Props Area/Debris & Misc" unique_id=1009530890 instance=ExtResource("267_ov0ke")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -24.5)
+
+[node name="brick_mx_4_0" parent="Props Area/Debris & Misc" unique_id=365867810 instance=ExtResource("268_i6s8j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -26.5)
+
+[node name="brick_mx_4_1" parent="Props Area/Debris & Misc" unique_id=868882032 instance=ExtResource("269_e2a5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.99, 0, -28.5)
+
+[node name="brick_mx_4_2" parent="Props Area/Debris & Misc" unique_id=1633999026 instance=ExtResource("270_4yqwm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, -30.5)
+
+[node name="brick_mx_4_3" parent="Props Area/Debris & Misc" unique_id=1191265798 instance=ExtResource("271_hlvie")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.99, 0, -32.5)
+
+[node name="bricks_stacked_mx_1" parent="Props Area/Debris & Misc" unique_id=1327909184 instance=ExtResource("272_gp0hv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.03, 0, -34.57)
+
+[node name="bricks_stacked_mx_1_0" parent="Props Area/Debris & Misc" unique_id=169370637 instance=ExtResource("273_ceak3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.03, 0, -36.49)
+
+[node name="bricks_stacked_mx_2" parent="Props Area/Debris & Misc" unique_id=1359493441 instance=ExtResource("274_iigc6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.03, 0, -38.57)
+
+[node name="bricks_stacked_mx_2_0" parent="Props Area/Debris & Misc" unique_id=882975778 instance=ExtResource("275_dyo34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.03, 0, -40.49)
+
+[node name="bricks_stacked_mx_3" parent="Props Area/Debris & Misc" unique_id=482568327 instance=ExtResource("276_65obc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.03, 0, -42.57)
+
+[node name="bricks_stacked_mx_3_0" parent="Props Area/Debris & Misc" unique_id=750050796 instance=ExtResource("277_hmr54")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.03, 0, -44.49)
+
+[node name="bricks_stacked_mx_4" parent="Props Area/Debris & Misc" unique_id=1701616151 instance=ExtResource("278_yr1bn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.03, 0, 5.43)
+
+[node name="bricks_stacked_mx_4_0" parent="Props Area/Debris & Misc" unique_id=821214456 instance=ExtResource("279_4t42a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.03, 0, 3.51)
+
+[node name="debris_bricks_mx_1" parent="Props Area/Debris & Misc" unique_id=1595923044 instance=ExtResource("280_agjp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.04, 0, -1)
+
+[node name="debris_bricks_mx_1_0" parent="Props Area/Debris & Misc" unique_id=597434659 instance=ExtResource("281_oh7sh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 0, -5)
+
+[node name="debris_bricks_mx_2" parent="Props Area/Debris & Misc" unique_id=1876700373 instance=ExtResource("282_05kvw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.05, 0, -9.5)
+
+[node name="debris_bricks_mx_2_0" parent="Props Area/Debris & Misc" unique_id=478363748 instance=ExtResource("283_r7dyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 0, -14)
+
+[node name="gravel_pile_hr_1" parent="Props Area/Debris & Misc" unique_id=1155786833 instance=ExtResource("284_gsrik")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80.91, 0, -18.5)
+
+[node name="gravel_pile_hr_2" parent="Props Area/Debris & Misc" unique_id=837179570 instance=ExtResource("285_hrmos")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.01, 0, -23)
+
+[node name="Decals" type="Node3D" parent="Props Area" unique_id=627000156]
+
+[node name="graffiti_mx_1" parent="Props Area/Decals" unique_id=158203184 instance=ExtResource("286_qpbv4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.5, 5.5)
+
+[node name="graffiti_mx_2" parent="Props Area/Decals" unique_id=1864837842 instance=ExtResource("287_w65hm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.9, 3.5)
+
+[node name="graffiti_mx_4" parent="Props Area/Decals" unique_id=843620010 instance=ExtResource("288_gvicp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.53, 1.5)
+
+[node name="graffiti_mx_5" parent="Props Area/Decals" unique_id=494877136 instance=ExtResource("289_bfr8s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.56, -0.5)
+
+[node name="poster_cx_11" parent="Props Area/Decals" unique_id=1437065213 instance=ExtResource("290_w2vlb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.42, -2.5)
+
+[node name="poster_cx_12" parent="Props Area/Decals" unique_id=1774972193 instance=ExtResource("291_e7d0g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.44, -4.5)
+
+[node name="poster_cx_13" parent="Props Area/Decals" unique_id=690872755 instance=ExtResource("292_dq3i5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.42, -6.5)
+
+[node name="poster_cx_15" parent="Props Area/Decals" unique_id=557673853 instance=ExtResource("293_c3lwk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.41, -8.5)
+
+[node name="poster_cx_16" parent="Props Area/Decals" unique_id=1625995153 instance=ExtResource("294_o6nl7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.29, -10.5)
+
+[node name="poster_cx_4" parent="Props Area/Decals" unique_id=1982366552 instance=ExtResource("295_vvdq0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.28, -12.5)
+
+[node name="poster_cx_5" parent="Props Area/Decals" unique_id=292702953 instance=ExtResource("296_bdlky")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.57, -14.5)
+
+[node name="poster_cx_9" parent="Props Area/Decals" unique_id=231672174 instance=ExtResource("297_ceuho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89, 0.41, -16.5)
+
+[node name="Doors & Gates" type="Node3D" parent="Props Area" unique_id=1587173051]
+
+[node name="door_hr_12" parent="Props Area/Doors & Gates" unique_id=2139248525 instance=ExtResource("298_4t2f8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.5, 0, 5.48)
+
+[node name="door_hr_13" parent="Props Area/Doors & Gates" unique_id=837279300 instance=ExtResource("299_kmx8u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.5, 0, 3.48)
+
+[node name="door_hr_14" parent="Props Area/Doors & Gates" unique_id=322220244 instance=ExtResource("300_3j0wa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.5, 0, 1.48)
+
+[node name="door_hr_6" parent="Props Area/Doors & Gates" unique_id=2061556095 instance=ExtResource("301_ti34b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.5, 0, -0.52)
+
+[node name="door_hr_8" parent="Props Area/Doors & Gates" unique_id=1513739989 instance=ExtResource("302_rheww")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.5, 0, -2.52)
+
+[node name="gate_1" parent="Props Area/Doors & Gates" unique_id=1718276390 instance=ExtResource("303_ivoc4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.5, 0, -4.53)
+
+[node name="Large Props & Machinery" type="Node3D" parent="Props Area" unique_id=1694975881]
+
+[node name="cage_mx_1" parent="Props Area/Large Props & Machinery" unique_id=1313556860 instance=ExtResource("304_p5ukl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.96, 0, 3)
+
+[node name="chimney_a_1" parent="Props Area/Large Props & Machinery" unique_id=66027600 instance=ExtResource("305_k550g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, 0)
+
+[node name="chimney_a_1_1" parent="Props Area/Large Props & Machinery" unique_id=1403259631 instance=ExtResource("306_dlw55")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -2)
+
+[node name="chimney_a_2" parent="Props Area/Large Props & Machinery" unique_id=1761669763 instance=ExtResource("307_qxe16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -4)
+
+[node name="chimney_a_2_1" parent="Props Area/Large Props & Machinery" unique_id=1902570308 instance=ExtResource("308_psj16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -6)
+
+[node name="chimney_a_3" parent="Props Area/Large Props & Machinery" unique_id=967903642 instance=ExtResource("309_vv5ye")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107.25, 0.11, -8)
+
+[node name="chimney_a_3_1" parent="Props Area/Large Props & Machinery" unique_id=927722691 instance=ExtResource("310_xnss5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107.25, 0.11, -10)
+
+[node name="chimney_a_4" parent="Props Area/Large Props & Machinery" unique_id=561366361 instance=ExtResource("311_wobuh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -12)
+
+[node name="chimney_a_4_1" parent="Props Area/Large Props & Machinery" unique_id=1942421319 instance=ExtResource("312_oyan5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -14)
+
+[node name="distillery_mx_1" parent="Props Area/Large Props & Machinery" unique_id=19392849 instance=ExtResource("313_7ttra")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.93, 0, -19)
+
+[node name="electrical_equipment_1" parent="Props Area/Large Props & Machinery" unique_id=934037370 instance=ExtResource("314_lu5u4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -21.33)
+
+[node name="electrical_equipment_2" parent="Props Area/Large Props & Machinery" unique_id=788149562 instance=ExtResource("315_k2f85")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -23.41)
+
+[node name="machinery_mx_1" parent="Props Area/Large Props & Machinery" unique_id=1322444309 instance=ExtResource("316_s7onn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -25)
+
+[node name="pipe_ax_1" parent="Props Area/Large Props & Machinery" unique_id=2062440523 instance=ExtResource("317_gmqxc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -32)
+
+[node name="pipes_hr_1" parent="Props Area/Large Props & Machinery" unique_id=1728852348 instance=ExtResource("318_mum6j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -37.05)
+
+[node name="pipes_hr_1_elbow_1" parent="Props Area/Large Props & Machinery" unique_id=1446001673 instance=ExtResource("319_vkv2s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.92, 0.3, -39.05)
+
+[node name="pipes_hr_1_horizontal_middle_1" parent="Props Area/Large Props & Machinery" unique_id=201532773 instance=ExtResource("320_c1wkq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0.2, -41.05)
+
+[node name="pipes_hr_1_horizontal_middle_2" parent="Props Area/Large Props & Machinery" unique_id=2116952963 instance=ExtResource("321_ujmaj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0.2, -43.05)
+
+[node name="pipes_hr_1_vertical_end_1" parent="Props Area/Large Props & Machinery" unique_id=99916622 instance=ExtResource("322_o030n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 107, 0, -45.05)
+
+[node name="pipes_hr_1_vertical_end_2" parent="Props Area/Large Props & Machinery" unique_id=382844557 instance=ExtResource("323_ccr3i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116, 0, 5.45)
+
+[node name="portal_mx_1" parent="Props Area/Large Props & Machinery" unique_id=2086711311 instance=ExtResource("324_5mvgb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 115.23, 0, 0)
+
+[node name="rainwater_downpipe_hl_1_end" parent="Props Area/Large Props & Machinery" unique_id=163458895 instance=ExtResource("325_k81gt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 115.9, 2.84, -2.1)
+
+[node name="rainwater_downpipe_hl_1_middle" parent="Props Area/Large Props & Machinery" unique_id=859470306 instance=ExtResource("326_ste7y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 115.9, 3, -4.09)
+
+[node name="rainwater_pipe_hl_1_end_1" parent="Props Area/Large Props & Machinery" unique_id=403450622 instance=ExtResource("327_n77qv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 0.19, -6.11)
+
+[node name="rainwater_pipe_hl_1_end_2" parent="Props Area/Large Props & Machinery" unique_id=1497160620 instance=ExtResource("328_tgjgm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 3, -8.11)
+
+[node name="rainwater_pipe_hl_1_middle" parent="Props Area/Large Props & Machinery" unique_id=593304060 instance=ExtResource("329_fdapu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 0.19, -10.11)
+
+[node name="rainwater_pipe_hl_1_singular" parent="Props Area/Large Props & Machinery" unique_id=1614460286 instance=ExtResource("330_5axhk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114, 3, -12.11)
+
+[node name="shipping_container_mx_1" parent="Props Area/Large Props & Machinery" unique_id=495133988 instance=ExtResource("331_qqi6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.01, 0, -20.5)
+
+[node name="shipping_container_mx_1_1" parent="Props Area/Large Props & Machinery" unique_id=1973520650 instance=ExtResource("332_glbe2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.01, 0, -33.5)
+
+[node name="shipping_container_mx_1_2" parent="Props Area/Large Props & Machinery" unique_id=229017291 instance=ExtResource("333_e63gf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.01, 0, -1)
+
+[node name="shipping_container_mx_1_hollow_1" parent="Props Area/Large Props & Machinery" unique_id=416790314 instance=ExtResource("334_xmqsu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.78, 0, -16)
+
+[node name="shipping_container_mx_1_hollow_1_1" parent="Props Area/Large Props & Machinery" unique_id=1232199025 instance=ExtResource("335_040nw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.78, 0, -31)
+
+[node name="shipping_container_mx_1_hollow_1_2" parent="Props Area/Large Props & Machinery" unique_id=2052029782 instance=ExtResource("336_w5x5h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.78, 0, -2.5)
+
+[node name="shipping_container_mx_2" parent="Props Area/Large Props & Machinery" unique_id=106447630 instance=ExtResource("337_kja0q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133, 0, -13)
+
+[node name="shipping_container_mx_2_1" parent="Props Area/Large Props & Machinery" unique_id=2061879167 instance=ExtResource("338_fw22i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133, 0, -21)
+
+[node name="shipping_container_mx_2_2" parent="Props Area/Large Props & Machinery" unique_id=411600711 instance=ExtResource("339_d2y7s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133, 0, -29)
+
+[node name="storage_tank_mx_1" parent="Props Area/Large Props & Machinery" unique_id=1204051502 instance=ExtResource("340_dyseo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.2, 0, -35.5)
+
+[node name="tank_system_mx_1" parent="Props Area/Large Props & Machinery" unique_id=529658747 instance=ExtResource("341_6rgyw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.99, 0.01, -40.5)
+
+[node name="test_machine_mx_1" parent="Props Area/Large Props & Machinery" unique_id=1227461069 instance=ExtResource("342_hmm0v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.31, 0, 2.5)
+
+[node name="wires_holder_hr_large_1" parent="Props Area/Large Props & Machinery" unique_id=2121083716 instance=ExtResource("343_f6fvr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.2, -1.04)
+
+[node name="wires_holder_hr_large_1_1" parent="Props Area/Large Props & Machinery" unique_id=779455700 instance=ExtResource("344_ks34i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.2, -3.04)
+
+[node name="wires_holder_hr_small_1" parent="Props Area/Large Props & Machinery" unique_id=1452784766 instance=ExtResource("345_wq8r0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.1, -5.04)
+
+[node name="wires_holder_hr_small_1_1" parent="Props Area/Large Props & Machinery" unique_id=1806823846 instance=ExtResource("346_ltgyf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.1, -7.04)
+
+[node name="wires_hr_1" parent="Props Area/Large Props & Machinery" unique_id=1453866521 instance=ExtResource("347_s27b4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.25, -9.04)
+
+[node name="wires_hr_2" parent="Props Area/Large Props & Machinery" unique_id=116319676 instance=ExtResource("348_2rq23")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.17, -11)
+
+[node name="wires_hr_2_1" parent="Props Area/Large Props & Machinery" unique_id=1711795658 instance=ExtResource("349_05hcm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.15, -13)
+
+[node name="wires_hr_2_2" parent="Props Area/Large Props & Machinery" unique_id=53563909 instance=ExtResource("350_10blt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.2, -15)
+
+[node name="wires_hr_3" parent="Props Area/Large Props & Machinery" unique_id=1958337597 instance=ExtResource("351_nl0hq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.17, -17)
+
+[node name="wires_hr_3_1" parent="Props Area/Large Props & Machinery" unique_id=2076533307 instance=ExtResource("352_64bhy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.15, -19)
+
+[node name="wires_hr_3_2" parent="Props Area/Large Props & Machinery" unique_id=761004703 instance=ExtResource("353_poa5v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.2, -21)
+
+[node name="wires_hr_4" parent="Props Area/Large Props & Machinery" unique_id=262036626 instance=ExtResource("354_k4psa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.25, -23)
+
+[node name="wires_hr_5" parent="Props Area/Large Props & Machinery" unique_id=136387704 instance=ExtResource("355_nd7wo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 0.25, -25)
+
+[node name="Light Sources" type="Node3D" parent="Props Area" unique_id=374138572]
+
+[node name="lamp_mx_1_a_off" parent="Props Area/Light Sources" unique_id=1331495521 instance=ExtResource("356_rplfw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.2, 5.37)
+
+[node name="lamp_mx_1_a_on" parent="Props Area/Light Sources" unique_id=1060967674 instance=ExtResource("357_hi7r2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.2, 3.37)
+
+[node name="lamp_mx_1_b_off" parent="Props Area/Light Sources" unique_id=1937078685 instance=ExtResource("358_alk3m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.2, 1.37)
+
+[node name="lamp_mx_1_b_on" parent="Props Area/Light Sources" unique_id=1033494172 instance=ExtResource("359_8i526")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.2, -0.63)
+
+[node name="lamp_mx_2_off" parent="Props Area/Light Sources" unique_id=1543084143 instance=ExtResource("360_dl3l1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.31, -2.74)
+
+[node name="lamp_mx_2_on" parent="Props Area/Light Sources" unique_id=1509276823 instance=ExtResource("361_ql4f8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.31, -4.74)
+
+[node name="lamp_mx_3_off" parent="Props Area/Light Sources" unique_id=256837261 instance=ExtResource("362_mb1sm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.19, -6.86)
+
+[node name="lamp_mx_3_on" parent="Props Area/Light Sources" unique_id=1400531514 instance=ExtResource("363_83rle")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.19, -8.86)
+
+[node name="lamp_mx_4_off" parent="Props Area/Light Sources" unique_id=36008656 instance=ExtResource("364_p8tqe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.47, -10.92)
+
+[node name="lamp_mx_4_on" parent="Props Area/Light Sources" unique_id=156430794 instance=ExtResource("365_docg5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149, 0.47, -12.92)
+
+[node name="Masks" type="Node3D" parent="Props Area" unique_id=1614875648]
+
+[node name="mask_mx_1" parent="Props Area/Masks" unique_id=245772760 instance=ExtResource("366_lfqci")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, 5.5)
+
+[node name="mask_mx_1_1" parent="Props Area/Masks" unique_id=1457143364 instance=ExtResource("367_yfikw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, 3.5)
+
+[node name="mask_mx_2" parent="Props Area/Masks" unique_id=538080636 instance=ExtResource("368_m7fjb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, 1.5)
+
+[node name="mask_mx_2_1" parent="Props Area/Masks" unique_id=1034428007 instance=ExtResource("369_c230j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, -0.5)
+
+[node name="mask_mx_3" parent="Props Area/Masks" unique_id=1296666250 instance=ExtResource("370_jpvbi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, -2.5)
+
+[node name="mask_mx_3_1" parent="Props Area/Masks" unique_id=1637748745 instance=ExtResource("371_krug7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, -4.5)
+
+[node name="mask_mx_4" parent="Props Area/Masks" unique_id=390650372 instance=ExtResource("372_vsyjq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, -6.5)
+
+[node name="mask_mx_5" parent="Props Area/Masks" unique_id=793288859 instance=ExtResource("373_eleb3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, -8.5)
+
+[node name="mask_mx_5_1" parent="Props Area/Masks" unique_id=905925085 instance=ExtResource("374_g3uv0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154, 0, -10.5)
+
+[node name="Props" type="Node3D" parent="Props Area" unique_id=1425525299]
+
+[node name="ancient_artifact_mx_1" parent="Props Area/Props" unique_id=948131683 instance=ExtResource("375_gvtyj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, 5.44)
+
+[node name="baking_soda_1" parent="Props Area/Props" unique_id=762789805 instance=ExtResource("376_1ma2t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, 3.5)
+
+[node name="ball_bearing_mx_1_1_large" parent="Props Area/Props" unique_id=1429380860 instance=ExtResource("377_6m8om")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0.05, 1.5)
+
+[node name="ball_bearing_mx_1_1_small" parent="Props Area/Props" unique_id=1078408631 instance=ExtResource("378_uv03d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0.03, -0.5)
+
+[node name="ball_bearing_mx_1_2_large" parent="Props Area/Props" unique_id=1311042432 instance=ExtResource("379_67t2p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0.05, -2.5)
+
+[node name="ball_bearing_mx_1_2_small" parent="Props Area/Props" unique_id=875312154 instance=ExtResource("380_vyx3d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0.03, -4.5)
+
+[node name="ball_bearing_mx_1_large" parent="Props Area/Props" unique_id=68403143 instance=ExtResource("381_fj8cm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0.05, -6.5)
+
+[node name="ball_bearing_mx_1_small" parent="Props Area/Props" unique_id=103611375 instance=ExtResource("382_3adfv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0.03, -8.5)
+
+[node name="bench_mx_1" parent="Props Area/Props" unique_id=1458711254 instance=ExtResource("383_tfnj4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -10.5)
+
+[node name="bench_mx_1_1" parent="Props Area/Props" unique_id=171980784 instance=ExtResource("384_q6mke")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -12.5)
+
+[node name="bench_mx_1_2" parent="Props Area/Props" unique_id=305654967 instance=ExtResource("385_bxn68")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -14.5)
+
+[node name="bolt_mx_1" parent="Props Area/Props" unique_id=543784949 instance=ExtResource("386_lw7aw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -16.5)
+
+[node name="bolt_mx_1_1" parent="Props Area/Props" unique_id=1752618744 instance=ExtResource("387_dy5ss")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -18.51)
+
+[node name="bucket_mx_1" parent="Props Area/Props" unique_id=1846959992 instance=ExtResource("388_eyb02")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -20.49)
+
+[node name="bucket_mx_2" parent="Props Area/Props" unique_id=693552472 instance=ExtResource("389_p0pwn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -22.49)
+
+[node name="bucket_mx_3" parent="Props Area/Props" unique_id=1748832709 instance=ExtResource("390_4kpi0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -24.49)
+
+[node name="cardboard_box_1" parent="Props Area/Props" unique_id=1821169178 instance=ExtResource("391_cscb6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -26.49)
+
+[node name="cardboard_box_2" parent="Props Area/Props" unique_id=1426346606 instance=ExtResource("392_sdtnm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -28.49)
+
+[node name="cement_bag_mp_1" parent="Props Area/Props" unique_id=1828107294 instance=ExtResource("393_0yxjc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -30.49)
+
+[node name="cement_bags_mp_1_pallet_1" parent="Props Area/Props" unique_id=84617297 instance=ExtResource("394_jrghe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -34.5)
+
+[node name="cement_bags_mp_1_pallet_2" parent="Props Area/Props" unique_id=944954937 instance=ExtResource("395_1ffcl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -39)
+
+[node name="concrete_block_mx_1" parent="Props Area/Props" unique_id=1925421194 instance=ExtResource("396_jf4lk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, -43.5)
+
+[node name="first_aid_kit_hr_1" parent="Props Area/Props" unique_id=1023954258 instance=ExtResource("397_ty2fq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, 5.5)
+
+[node name="first_aid_kit_hr_2" parent="Props Area/Props" unique_id=1575556663 instance=ExtResource("398_vevkd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, 3.5)
+
+[node name="first_aid_kit_hr_2_1" parent="Props Area/Props" unique_id=1742473351 instance=ExtResource("399_xghy0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, 1.5)
+
+[node name="fish_mx_1" parent="Props Area/Props" unique_id=1164406878 instance=ExtResource("400_fxnwt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166.05, 0, -0.5)
+
+[node name="fishing_hook_mx_1" parent="Props Area/Props" unique_id=1798648228 instance=ExtResource("401_hd8pb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166.08, 0, -2.48)
+
+[node name="fishing_hook_mx_2" parent="Props Area/Props" unique_id=1753756424 instance=ExtResource("402_7qkhi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -4.5)
+
+[node name="gas_cylinder_mx_1" parent="Props Area/Props" unique_id=191615315 instance=ExtResource("403_ikjco")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -6.5)
+
+[node name="gear_mx_1" parent="Props Area/Props" unique_id=131143948 instance=ExtResource("404_4oyda")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -8.5)
+
+[node name="gear_mx_2" parent="Props Area/Props" unique_id=1768557151 instance=ExtResource("405_irc4s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -10.5)
+
+[node name="gear_mx_3" parent="Props Area/Props" unique_id=670688077 instance=ExtResource("406_4t7ly")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -12.5)
+
+[node name="gear_mx_4" parent="Props Area/Props" unique_id=549433316 instance=ExtResource("407_dm1bd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0.03, -14.5)
+
+[node name="gear_mx_5" parent="Props Area/Props" unique_id=1360148237 instance=ExtResource("408_8jv0x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0.04, -16.5)
+
+[node name="gear_mx_6" parent="Props Area/Props" unique_id=531270963 instance=ExtResource("409_70pnc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -18.5)
+
+[node name="glass_bottle_mx_1" parent="Props Area/Props" unique_id=1654580913 instance=ExtResource("410_x348m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -20.5)
+
+[node name="glass_bottle_mx_2" parent="Props Area/Props" unique_id=1199363067 instance=ExtResource("411_ullb3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -22.5)
+
+[node name="glass_bottle_mx_3" parent="Props Area/Props" unique_id=1340639025 instance=ExtResource("412_7dvlb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -24.5)
+
+[node name="handheld_fm_radio_etx_1" parent="Props Area/Props" unique_id=478922223 instance=ExtResource("413_vn02y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -26.5)
+
+[node name="hanging_shelf_mx_1" parent="Props Area/Props" unique_id=1278896656 instance=ExtResource("414_3eabu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0.24, -28.65)
+
+[node name="hanging_shelf_mx_1_1" parent="Props Area/Props" unique_id=298506702 instance=ExtResource("415_koxku")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0.24, -30.65)
+
+[node name="hanging_shelf_mx_2" parent="Props Area/Props" unique_id=1609661156 instance=ExtResource("416_jtbf8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0.24, -32.65)
+
+[node name="hanging_shelf_mx_2_1" parent="Props Area/Props" unique_id=572634831 instance=ExtResource("417_tcnsa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0.24, -34.65)
+
+[node name="hanging_shelf_mx_3" parent="Props Area/Props" unique_id=1294294200 instance=ExtResource("418_88qpg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0.24, -36.71)
+
+[node name="hanging_shelf_mx_3_1" parent="Props Area/Props" unique_id=90740993 instance=ExtResource("419_vnm48")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0.24, -38.7)
+
+[node name="hexagon_nut_mx_1" parent="Props Area/Props" unique_id=2073864495 instance=ExtResource("420_ectpr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -40.49)
+
+[node name="hexagon_nut_mx_2" parent="Props Area/Props" unique_id=8588073 instance=ExtResource("421_carwe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -42.49)
+
+[node name="hexagon_nut_mx_2_1" parent="Props Area/Props" unique_id=336415247 instance=ExtResource("422_mwavv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166, 0, -44.49)
+
+[node name="jam_jar_mp_1_medium" parent="Props Area/Props" unique_id=1391732691 instance=ExtResource("423_2b752")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, 5.5)
+
+[node name="jam_jar_mp_1_small" parent="Props Area/Props" unique_id=1010972976 instance=ExtResource("424_07in1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, 3.5)
+
+[node name="jerrycan_mx_1" parent="Props Area/Props" unique_id=1070016224 instance=ExtResource("425_baxod")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173.08, 0, 1.5)
+
+[node name="ladder_hr_1_short" parent="Props Area/Props" unique_id=1912194311 instance=ExtResource("426_2s2i1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.9, 2.5, -0.5)
+
+[node name="luggage_mp_1" parent="Props Area/Props" unique_id=1182639774 instance=ExtResource("427_3iu7t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -2.5)
+
+[node name="mail_box_mx_1" parent="Props Area/Props" unique_id=1654536761 instance=ExtResource("428_opvls")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0.2, -4.55)
+
+[node name="mail_box_mx_1_1" parent="Props Area/Props" unique_id=452885046 instance=ExtResource("429_ut7tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0.2, -6.55)
+
+[node name="map_mx_1" parent="Props Area/Props" unique_id=824520004 instance=ExtResource("430_533wk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -10.5)
+
+[node name="metal_barrel_hr_1" parent="Props Area/Props" unique_id=1797048287 instance=ExtResource("431_rny1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -13)
+
+[node name="metal_barrel_hr_2" parent="Props Area/Props" unique_id=1545242529 instance=ExtResource("432_7p3ck")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -15)
+
+[node name="metal_barrel_hr_3" parent="Props Area/Props" unique_id=1000921354 instance=ExtResource("433_vvhnh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -17)
+
+[node name="metal_barrel_hr_4" parent="Props Area/Props" unique_id=875177713 instance=ExtResource("434_y72fg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -19)
+
+[node name="metal_barrel_hr_4_1" parent="Props Area/Props" unique_id=2103074208 instance=ExtResource("435_1hjt4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -21)
+
+[node name="old_mattress_mx_1" parent="Props Area/Props" unique_id=29007369 instance=ExtResource("436_jat6i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -25)
+
+[node name="package_hr_1" parent="Props Area/Props" unique_id=1166229277 instance=ExtResource("437_gw8kv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173.01, 0, -26.99)
+
+[node name="paint_can_mx_1" parent="Props Area/Props" unique_id=1223721249 instance=ExtResource("438_fyxcq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -29)
+
+[node name="pickles_jar_mp_1_medium" parent="Props Area/Props" unique_id=882712572 instance=ExtResource("439_4ghh8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -31)
+
+[node name="pickles_jar_mp_1_small" parent="Props Area/Props" unique_id=108658989 instance=ExtResource("440_ffgu5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173, 0, -33)
+
+[node name="pipe_e_1" parent="Props Area/Props" unique_id=258889498 instance=ExtResource("441_wgntf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 172.87, 0, -38)
+
+[node name="pipe_e_2" parent="Props Area/Props" unique_id=1337226997 instance=ExtResource("442_grer5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 173.11, 0, -44)
+
+[node name="pipe_e_3" parent="Props Area/Props" unique_id=1916808868 instance=ExtResource("443_x8wul")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 179.67, 0, 2.5)
+
+[node name="pipe_mx_1" parent="Props Area/Props" unique_id=1563897703 instance=ExtResource("444_oxekv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0.03, -1)
+
+[node name="pipe_mx_2" parent="Props Area/Props" unique_id=1765874617 instance=ExtResource("445_6v8yh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0.02, -3)
+
+[node name="plastic_bottle_mx_1" parent="Props Area/Props" unique_id=101153625 instance=ExtResource("446_nf4p8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -5)
+
+[node name="plastic_bottle_mx_1_dirty" parent="Props Area/Props" unique_id=1376911739 instance=ExtResource("447_a6hj7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -7)
+
+[node name="plastic_bottle_mx_1_dirty_squashed" parent="Props Area/Props" unique_id=1970752480 instance=ExtResource("448_5q20i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -9)
+
+[node name="saw_blade_1" parent="Props Area/Props" unique_id=1774518105 instance=ExtResource("449_jo8jk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -11)
+
+[node name="scrap_metal_mx_1" parent="Props Area/Props" unique_id=959819087 instance=ExtResource("450_qntcb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -13)
+
+[node name="scrap_metal_mx_1_1" parent="Props Area/Props" unique_id=1873633288 instance=ExtResource("451_4r3t8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -15)
+
+[node name="scrap_metal_mx_1_2" parent="Props Area/Props" unique_id=1052287449 instance=ExtResource("452_mh7xo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -17)
+
+[node name="shelf_mx_1" parent="Props Area/Props" unique_id=1413370562 instance=ExtResource("453_pjnki")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -19)
+
+[node name="shelf_mx_2" parent="Props Area/Props" unique_id=1763709344 instance=ExtResource("454_ky2qx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -21)
+
+[node name="shelf_mx_3" parent="Props Area/Props" unique_id=1956207748 instance=ExtResource("455_2ad7r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -22.99)
+
+[node name="shelf_mx_3_1" parent="Props Area/Props" unique_id=12517868 instance=ExtResource("456_d3c43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -24.99)
+
+[node name="shelf_mx_4" parent="Props Area/Props" unique_id=1083255047 instance=ExtResource("457_wuds8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -26.99)
+
+[node name="shelf_mx_4_1" parent="Props Area/Props" unique_id=1269309936 instance=ExtResource("458_v7gy6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -28.99)
+
+[node name="shelf_mx_5" parent="Props Area/Props" unique_id=1004282047 instance=ExtResource("459_2hwqn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -30.99)
+
+[node name="shelf_mx_5_1" parent="Props Area/Props" unique_id=1548012086 instance=ExtResource("460_nrn27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -32.99)
+
+[node name="shelf_mx_5_2" parent="Props Area/Props" unique_id=616322090 instance=ExtResource("461_yxxaq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -34.99)
+
+[node name="shelf_mx_6" parent="Props Area/Props" unique_id=375775178 instance=ExtResource("462_dj47w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -36.99)
+
+[node name="shelf_mx_6_1" parent="Props Area/Props" unique_id=1984829061 instance=ExtResource("463_acxwo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -38.99)
+
+[node name="shelf_mx_6_2" parent="Props Area/Props" unique_id=851145283 instance=ExtResource("464_6fdnh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -40.99)
+
+[node name="shelf_mx_7" parent="Props Area/Props" unique_id=4268144 instance=ExtResource("465_hm6dy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -42.99)
+
+[node name="shelf_mx_8" parent="Props Area/Props" unique_id=584972374 instance=ExtResource("466_3u0wk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, -45.01)
+
+[node name="shelf_mx_8_1" parent="Props Area/Props" unique_id=534365844 instance=ExtResource("467_8dv60")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, 5.48)
+
+[node name="shelf_mx_8_2" parent="Props Area/Props" unique_id=827738033 instance=ExtResource("468_tlcgk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, 3.48)
+
+[node name="soap_mx_1" parent="Props Area/Props" unique_id=1944603824 instance=ExtResource("469_ndwcb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, 1.5)
+
+[node name="soap_mx_2" parent="Props Area/Props" unique_id=637842635 instance=ExtResource("470_8u1lv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186.05, 0, -0.5)
+
+[node name="speaker_mx_1" parent="Props Area/Props" unique_id=672964445 instance=ExtResource("471_q4l3s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0.28, -2.78)
+
+[node name="speaker_mx_1_2" parent="Props Area/Props" unique_id=1442519960 instance=ExtResource("472_as185")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0.28, -4.78)
+
+[node name="spring_mx_1_large" parent="Props Area/Props" unique_id=119121057 instance=ExtResource("473_g7k0k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -6.5)
+
+[node name="spring_mx_1_small" parent="Props Area/Props" unique_id=2135617840 instance=ExtResource("474_oaw4n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -8.5)
+
+[node name="stand_mx_1" parent="Props Area/Props" unique_id=1545370827 instance=ExtResource("475_v23kw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -12.5)
+
+[node name="stand_mx_2" parent="Props Area/Props" unique_id=1387852725 instance=ExtResource("476_kh6jt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -17.5)
+
+[node name="stool_mx_1" parent="Props Area/Props" unique_id=970006401 instance=ExtResource("477_86xx8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -20)
+
+[node name="stool_mx_1_1" parent="Props Area/Props" unique_id=109044079 instance=ExtResource("478_mmxlk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -22)
+
+[node name="stool_mx_1_2" parent="Props Area/Props" unique_id=817561119 instance=ExtResource("479_5eb1d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -24)
+
+[node name="tire_1" parent="Props Area/Props" unique_id=1249848711 instance=ExtResource("480_r0ych")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -26)
+
+[node name="tire_2" parent="Props Area/Props" unique_id=228610198 instance=ExtResource("481_06w0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -28)
+
+[node name="toolbox_mx_1" parent="Props Area/Props" unique_id=1173383931 instance=ExtResource("482_lujhl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -30)
+
+[node name="wooden_barrel_1" parent="Props Area/Props" unique_id=395697777 instance=ExtResource("483_7ybby")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -32)
+
+[node name="wooden_board_1" parent="Props Area/Props" unique_id=304058773 instance=ExtResource("484_8imc6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -35)
+
+[node name="wooden_board_2" parent="Props Area/Props" unique_id=1199935836 instance=ExtResource("485_dm3pm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -39)
+
+[node name="wooden_board_3" parent="Props Area/Props" unique_id=1764126860 instance=ExtResource("486_xk1vk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 0, -43)
+
+[node name="wooden_crate_1" parent="Props Area/Props" unique_id=404095420 instance=ExtResource("487_0y7bb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192.01, 0, 3.5)
+
+[node name="wooden_crate_2_a" parent="Props Area/Props" unique_id=1496444312 instance=ExtResource("488_akrau")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0, 1.01)
+
+[node name="wooden_crate_2_b" parent="Props Area/Props" unique_id=1725366368 instance=ExtResource("489_gryoo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0, -0.99)
+
+[node name="wooden_crate_2_c" parent="Props Area/Props" unique_id=1381521579 instance=ExtResource("490_4xoxl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0, -2.86)
+
+[node name="wooden_crate_3" parent="Props Area/Props" unique_id=460438104 instance=ExtResource("491_202ty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0, -4.95)
+
+[node name="wooden_crate_hx_2" parent="Props Area/Props" unique_id=1291939960 instance=ExtResource("492_1coe0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0, -9)
+
+[node name="wooden_crate_hx_2_1" parent="Props Area/Props" unique_id=511457589 instance=ExtResource("493_rpkhl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0, -13)
+
+[node name="wooden_crate_hx_2_2" parent="Props Area/Props" unique_id=2020572613 instance=ExtResource("494_ehjdg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0, -17)
+
+[node name="wooden_crate_hx_3" parent="Props Area/Props" unique_id=1156539942 instance=ExtResource("495_7u53x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0.01, -21)
+
+[node name="wooden_crate_hx_3_1" parent="Props Area/Props" unique_id=42044578 instance=ExtResource("496_d2r3g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0.01, -25)
+
+[node name="wooden_crate_hx_3_2" parent="Props Area/Props" unique_id=58629495 instance=ExtResource("497_bvbmh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0.01, -29)
+
+[node name="wooden_crate_hx_4" parent="Props Area/Props" unique_id=2116834347 instance=ExtResource("498_ca7y0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0.01, -33)
+
+[node name="wooden_crate_hx_4_1" parent="Props Area/Props" unique_id=763851705 instance=ExtResource("499_xghp4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0.01, -37)
+
+[node name="wooden_crate_hx_4_2" parent="Props Area/Props" unique_id=2003290630 instance=ExtResource("500_3wucp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0.01, -41)
+
+[node name="wooden_crate_hx_5" parent="Props Area/Props" unique_id=1953849541 instance=ExtResource("501_6bt2y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0.01, -45)
+
+[node name="wooden_crate_hx_5_1" parent="Props Area/Props" unique_id=254204440 instance=ExtResource("502_dh2db")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0.01, 3.5)
+
+[node name="wooden_crate_hx_5_2" parent="Props Area/Props" unique_id=2095119896 instance=ExtResource("503_xw3eo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0.01, -1)
+
+[node name="wooden_crate_hx_6" parent="Props Area/Props" unique_id=1357539987 instance=ExtResource("504_3g803")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -5)
+
+[node name="wooden_crate_hx_6_1" parent="Props Area/Props" unique_id=1126963683 instance=ExtResource("505_hjc3p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -9)
+
+[node name="wooden_crate_hx_6_2" parent="Props Area/Props" unique_id=340532608 instance=ExtResource("506_5abn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -13)
+
+[node name="wooden_plank_1" parent="Props Area/Props" unique_id=692885048 instance=ExtResource("507_h7u0s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -15)
+
+[node name="wooden_plank_2" parent="Props Area/Props" unique_id=1529955866 instance=ExtResource("508_oj85t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198, 0, -17)
+
+[node name="wooden_plank_3" parent="Props Area/Props" unique_id=1129981079 instance=ExtResource("509_87jd7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.98, 0, -19)
+
+[node name="wooden_plank_4" parent="Props Area/Props" unique_id=1846103730 instance=ExtResource("510_ftqjm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.98, 0, -21)
+
+[node name="wooden_plank_5" parent="Props Area/Props" unique_id=604262589 instance=ExtResource("511_yocof")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.98, 0, -23)
+
+[node name="Structures" type="Node3D" parent="Props Area" unique_id=246802986]
+
+[node name="boiler_hx_4" parent="Props Area/Structures" unique_id=401154764 instance=ExtResource("512_q78wq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 208, 0, 2.5)
+
+[node name="platform_mx_1" parent="Props Area/Structures" unique_id=2042647343 instance=ExtResource("513_134fb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 208, 0, -4)
+
+[node name="rusty_crowbar_mx_1" parent="Props Area/Structures" unique_id=262446191 instance=ExtResource("514_02jc7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207.89, 0.02, -6.94)
+
+[node name="rusty_crowbar_mx_1_1" parent="Props Area/Structures" unique_id=2077466441 instance=ExtResource("515_s25xf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207.89, 0.02, -8.94)
+
+[node name="warehouse_hl_1" parent="Props Area/Structures" unique_id=323558843 instance=ExtResource("516_y2dho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 208, 0, -18.5)
+
+[node name="warehouse_hl_1_frame_piece" parent="Props Area/Structures" unique_id=1341925201 instance=ExtResource("517_dogtn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 208, 0, -26)
+
+[node name="water_tower_hm_1" parent="Props Area/Structures" unique_id=301774506 instance=ExtResource("518_om5qw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 208, 0, -33)
+
+[node name="Weapons & Tools" type="Node3D" parent="Props Area" unique_id=1122547626]
+
+[node name="allen_key_mx_1" parent="Props Area/Weapons & Tools" unique_id=1932622527 instance=ExtResource("519_k7osp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.97, 0, 5.5)
+
+[node name="axe_mx_1" parent="Props Area/Weapons & Tools" unique_id=1612572233 instance=ExtResource("520_pstn8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.93, 0.02, 3.61)
+
+[node name="axe_mx_1_1" parent="Props Area/Weapons & Tools" unique_id=1321159963 instance=ExtResource("521_8ef0y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.93, 0.02, 1.61)
+
+[node name="baseball_bat_mx_1" parent="Props Area/Weapons & Tools" unique_id=2034834731 instance=ExtResource("522_eddcq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.61, 0.05, -0.5)
+
+[node name="baseball_bat_mx_2" parent="Props Area/Weapons & Tools" unique_id=1012499526 instance=ExtResource("523_2cfb4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.61, 0.09, -2.5)
+
+[node name="cell_phone_hammer_mx_1" parent="Props Area/Weapons & Tools" unique_id=196572343 instance=ExtResource("524_skrsr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.87, 0.03, -4.48)
+
+[node name="flare_mx_1" parent="Props Area/Weapons & Tools" unique_id=153741667 instance=ExtResource("525_k3dip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0, -6.5)
+
+[node name="flare_mx_1_used" parent="Props Area/Weapons & Tools" unique_id=1577885925 instance=ExtResource("526_jwrrg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0, -8.5)
+
+[node name="glass_bottle_mx_3_broken" parent="Props Area/Weapons & Tools" unique_id=338719235 instance=ExtResource("527_08kql")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0.06, -10.5)
+
+[node name="hammer_mx_1" parent="Props Area/Weapons & Tools" unique_id=1244380434 instance=ExtResource("528_k20a8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0.05, -12.36)
+
+[node name="hammer_mx_1_1" parent="Props Area/Weapons & Tools" unique_id=1904074653 instance=ExtResource("529_mjavl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0.05, -14.36)
+
+[node name="hammer_mx_2" parent="Props Area/Weapons & Tools" unique_id=1584270494 instance=ExtResource("530_bcjnj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.99, 0.03, -16.36)
+
+[node name="hammer_mx_2_1" parent="Props Area/Weapons & Tools" unique_id=1161664055 instance=ExtResource("531_61uq5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.99, 0.03, -18.36)
+
+[node name="machete_mx_1" parent="Props Area/Weapons & Tools" unique_id=1083175752 instance=ExtResource("532_0hl13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.53, 0, -20.49)
+
+[node name="makeshift_melee_mx_1" parent="Props Area/Weapons & Tools" unique_id=1761607542 instance=ExtResource("533_a56df")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.69, 0.02, -22.49)
+
+[node name="melee_cross_mx_1" parent="Props Area/Weapons & Tools" unique_id=848229626 instance=ExtResource("534_hkkwo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.7, 0.01, -24.49)
+
+[node name="melee_fish_skewer_mx_1" parent="Props Area/Weapons & Tools" unique_id=1701048940 instance=ExtResource("535_eyycs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.64, 0.03, -26.5)
+
+[node name="melee_stale_baguette_mx_1" parent="Props Area/Weapons & Tools" unique_id=207252768 instance=ExtResource("536_qyj07")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.76, 0, -28.5)
+
+[node name="misc_tool_mx_1" parent="Props Area/Weapons & Tools" unique_id=1570758619 instance=ExtResource("537_0lvnq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.8, 0, -30.56)
+
+[node name="misc_tool_mx_2" parent="Props Area/Weapons & Tools" unique_id=337037822 instance=ExtResource("538_n0jw3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217.02, 0, -32.5)
+
+[node name="misc_tool_mx_3" parent="Props Area/Weapons & Tools" unique_id=1202741162 instance=ExtResource("539_droh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0, -34.5)
+
+[node name="misc_tool_mx_5" parent="Props Area/Weapons & Tools" unique_id=1860193630 instance=ExtResource("540_v1s1r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0, -36.5)
+
+[node name="paint_brush_mr_1" parent="Props Area/Weapons & Tools" unique_id=2138780912 instance=ExtResource("541_r04ch")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0, -38.5)
+
+[node name="pick_axe_mx_1" parent="Props Area/Weapons & Tools" unique_id=511017625 instance=ExtResource("542_xihbv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0.03, -40.33)
+
+[node name="pipe_melee_mx_1" parent="Props Area/Weapons & Tools" unique_id=724645856 instance=ExtResource("543_bsk8v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.97, 0.04, -42.34)
+
+[node name="rolling_pin_mx_1" parent="Props Area/Weapons & Tools" unique_id=1885859964 instance=ExtResource("544_vpb5l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 217, 0, -44.51)
+
+[node name="rubber_hammer_mx_1" parent="Props Area/Weapons & Tools" unique_id=1450802106 instance=ExtResource("545_3diqu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222, 0.05, 5.63)
+
+[node name="shovel_mx_1" parent="Props Area/Weapons & Tools" unique_id=2090861768 instance=ExtResource("546_u6661")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222, 0, 1)
+
+[node name="sickle_mx_1" parent="Props Area/Weapons & Tools" unique_id=1232174602 instance=ExtResource("547_6knoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 221.84, 0.01, -0.99)
+
+[node name="wrench_mx_1" parent="Props Area/Weapons & Tools" unique_id=361976600 instance=ExtResource("548_8rgf2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222, 0, -3)
+
+[node name="wrench_mx_2" parent="Props Area/Weapons & Tools" unique_id=1933469567 instance=ExtResource("549_i2nxm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222.02, 0, -4.99)
