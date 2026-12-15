@@ -79,6 +79,22 @@ var camera_crouch_speed: float = 4.0 # How fast the camera moves down/up when cr
 var is_crouching: bool = false:
 	set = set_crouching
 
+# Ladders work like in Source games. While we're inside a Ladder's zone we climb
+# instead of walking. Which way W and S take us depends on where we look:
+# - looking down: W climbs down, S climbs up
+# - facing the ladder: W climbs up, S climbs down
+# - facing away from it: W steps away and lets go, S does nothing
+# A/D shuffle sideways and jump lets go. There's no gravity while climbing.
+# Our position is already synced, so other players see us climb without anything new.
+var ladder: Ladder = null # Set by the Ladder itself when we enter or leave its zone
+var climb_speed: float = 200 * SOURCE_UNIT # 5 m/s, Source's ladder speed. The werewolf doesn't change it.
+var ladder_jump_speed: float = 270 * SOURCE_UNIT # How hard jumping pushes us off a ladder, like Source
+const LADDER_LOOK_DOWN_ANGLE: float = -PI / 6.0 # Looking down further than 30° turns W into "climb down"
+const LADDER_TOP_MARGIN: float = 40 * SOURCE_UNIT # Feet within 1 m of a ladder's top = standing at the top
+const LADDER_REGRAB_TIME: float = 0.3 # Seconds after jumping off before a ladder can catch us again
+var ladder_regrab_timer: float = 0.0
+var was_climbing: bool = false # Climbing last physics frame
+
 func _enter_tree():
 	Log.debug("Player._enter_tree()")
 	peer_id = name.to_int()
@@ -130,9 +146,25 @@ func _process(_delta: float) -> void:
 
 func _physics_process(delta: float) -> void:
 	var on_ground: bool = is_on_floor()
+	ladder_regrab_timer = maxf(ladder_regrab_timer - delta, 0.0)
 
 	# Movement keys are read straight from the keyboard, so they'd also fire
 	# while typing in the chat. Ignore them until the message is sent.
+	input_dir = Vector2.ZERO if Chat.is_typing else Input.get_vector("move_left", "move_right", "move_forward", "move_backward")
+
+	# On a ladder, climbing replaces walking, jumping, crouching and gravity
+	var climbing: bool = _is_climbing(on_ground)
+	if climbing:
+		_climb_ladder()
+		move_and_slide()
+		was_climbing = true
+		return
+	# Just climbed off the top (or side) of a ladder: drop the climbing speed so
+	# we settle onto the floor instead of flying up. Jumping off keeps its push.
+	if was_climbing and ladder_regrab_timer <= 0.0:
+		velocity.y = minf(velocity.y, 0.0)
+	was_climbing = false
+
 	# Jumping needs a fresh press each time, like in Source.
 	if Input.is_action_just_pressed("jump") and on_ground and not Chat.is_typing:
 		velocity.y = jump_velocity
@@ -147,7 +179,6 @@ func _physics_process(delta: float) -> void:
 	if not Chat.is_typing:
 		_update_crouch(Input.is_action_pressed("crouch"))
 
-	input_dir = Vector2.ZERO if Chat.is_typing else Input.get_vector("move_left", "move_right", "move_forward", "move_backward")
 	var wish_direction: Vector3 = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	var wish_speed: float = speed * crouch_speed_multiplier if is_crouching and on_ground else speed
 
@@ -186,6 +217,54 @@ func _accelerate(wish_direction: Vector3, wish_speed: float, speed_cap: float, a
 	if missing_speed <= 0.0: return
 	var added_speed: float = minf(acceleration * wish_speed * delta, missing_speed)
 	velocity += wish_direction * added_speed
+
+# Every physics frame. True if we should climb our ladder this frame instead of walking.
+func _is_climbing(on_ground: bool) -> bool:
+	if ladder == null or ladder_regrab_timer > 0.0: return false
+	# In the air we hold on, even with no keys pressed
+	if not on_ground: return true
+	# On the floor we only start climbing upwards, and never from the floor at the
+	# ladder's top: there W should walk us to the edge, not lift us into the air
+	var feet_height: float = global_position.y - STANDING_HEIGHT / 2.0
+	var at_top: bool = feet_height > ladder.get_top() - LADDER_TOP_MARGIN
+	return _climb_direction() > 0.0 and not at_top
+
+# 1 for up, -1 for down, 0 for neither, from W/S and where we look (see the
+# comment above the ladder variables)
+func _climb_direction() -> float:
+	var forward: float = -input_dir.y # W makes input_dir.y negative
+	if camera_controller.rotation.x < LADDER_LOOK_DOWN_ANGLE:
+		return -forward
+	if _is_facing_ladder():
+		return forward
+	return 0.0
+
+# True if we're turned towards the wall our ladder is on (within 90°)
+func _is_facing_ladder() -> bool:
+	var facing: Vector3 = -transform.basis.z
+	return facing.dot(ladder.get_wall_direction()) > 0.0
+
+# Every physics frame while climbing. Replaces walking: no gravity, no friction.
+func _climb_ladder() -> void:
+	var wall_direction: Vector3 = ladder.get_wall_direction()
+	# Jumping lets go, pushing us away from the wall
+	if Input.is_action_just_pressed("jump") and not Chat.is_typing:
+		velocity = -wall_direction * ladder_jump_speed
+		ladder_regrab_timer = LADDER_REGRAB_TIME
+		return
+
+	var climb_direction: float = _climb_direction()
+	velocity = Vector3.UP * climb_direction * climb_speed
+	# A/D shuffle sideways, at half speed
+	velocity += transform.basis.x * input_dir.x * climb_speed * 0.5
+	if climb_direction > 0.0:
+		# Climbing up also pushes us gently into the wall. The wall stops that
+		# while we climb, but once we're past the top it carries us over the edge
+		# onto the floor (our air movement alone is too weak to get us there).
+		velocity += wall_direction * climb_speed * 0.5
+	elif climb_direction == 0.0 and input_dir.y < 0.0:
+		# W while facing away from the ladder: step away from it and let go
+		velocity -= wall_direction * climb_speed * 0.5
 
 # Called when we land. Damages us if we fell fast enough (see safe_fall_speed).
 func _take_fall_damage(fall_speed: float) -> void:
