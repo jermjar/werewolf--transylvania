@@ -9,6 +9,9 @@ class_name ItemPickup extends RigidBody3D
 # to everyone.
 
 var item_data: ItemData # Set by the ItemSpawner before this is added
+# What Item.get_state() returned when the item was dropped (like a gun's
+# loaded rounds), handed back to it when it's picked up. Empty for a new item.
+var item_state: Dictionary = {}
 
 @onready var collision_shape: CollisionShape3D = $CollisionShape3D
 @onready var impact_damage_component: ImpactDamageComponent = $ImpactDamageComponent

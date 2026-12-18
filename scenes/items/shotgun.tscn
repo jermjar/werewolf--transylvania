@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/ranged_weapon.gd" id="1_ranged"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_shotgun"]
+albedo_color = Color(0.12, 0.12, 0.13, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_shotgun"]
+material = SubResource("StandardMaterial3D_shotgun")
+size = Vector3(0.07, 0.1, 0.9)
+
+[node name="Shotgun" type="Node3D"]
+script = ExtResource("1_ranged")
+damage = 10
+pellets = 8
+spread_degrees = 6.0
+max_range = 50.0
+fire_cooldown = 0.9
+ammo_type = 3
+magazine_size = 6
+reload_time = 0.5
+reload_one_at_a_time = true
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, -0.25, -0.6)
+mesh = SubResource("BoxMesh_shotgun")
+
+[node name="Muzzle" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, -0.22, -1.1)
+
+[node name="Flash" type="OmniLight3D" parent="Muzzle"]
+visible = false
+light_color = Color(1, 0.8, 0.45, 1)
+light_energy = 3.0
+omni_range = 3.0
+
+[node name="CooldownTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="ReloadTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="ShotSound" type="AudioStreamPlayer3D" parent="."]

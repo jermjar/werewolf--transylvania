@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AmmoData" format=3]
+
+[ext_resource type="Script" path="res://scripts/items/ammo_data.gd" id="1_data"]
+[ext_resource type="PackedScene" uid="uid://bdeyj6o1jw7jc" path="res://assets/models/psx_mega_pack_1/Items & Weapons/ammo_box_mp_4.glb" id="2_model"]
+
+[resource]
+script = ExtResource("1_data")
+ammo_type = 2
+amount = 5
+model = ExtResource("2_model")
