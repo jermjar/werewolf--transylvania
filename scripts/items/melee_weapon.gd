@@ -15,7 +15,7 @@ const SWING_BACK_TIME: float = 0.15
 @export var cooldown: float = 1.0
 @export var reach: float = 2.0
 
-@onready var mesh: MeshInstance3D = $Mesh
+@onready var mesh: Node3D = $Mesh # A single mesh or a whole imported model
 @onready var raycast: RayCast3D = $RayCast3D
 @onready var cooldown_timer: Timer = $CooldownTimer
 

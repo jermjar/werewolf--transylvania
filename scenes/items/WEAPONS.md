@@ -23,35 +23,54 @@ At night the werewolf holds its claws, so it can't fire guns (same as any other 
 
 ## Adding a new gun (no code needed)
 
-1. **Copy `scenes/items/shotgun.tscn`** (for example to `pistol.tscn`) and open it.
+1. **Copy `scenes/items/pistol.tscn`** (it uses a real model) or
+   `shotgun.tscn` (a placeholder box), for example to `rifle.tscn`, and open it.
 2. Select the root node and set its numbers in the Inspector (see the table below).
-3. **Swap the model:** replace the `Mesh` node's mesh (or put a model there,
-   keeping the node named `Mesh`; pickups size their collision box from it).
-   Move `Muzzle` to the end of the barrel; the flash light sits there.
-4. Optionally set **Shot Sound** to an audio file.
-5. **Copy `scenes/items/shotgun.tres`** (for example to `pistol.tres`), set
+3. **Swap the model.** The node named `Mesh` is what you see. It can be a
+   single mesh or a whole imported model:
+   1. Delete the old `Mesh` node.
+   2. Drag the model's `.glb` from the FileSystem onto the root node.
+   3. Rename it `Mesh`.
+   4. Move and turn it so the barrel points forward (-Z, the blue arrow's
+      opposite) and it sits in the lower right of the view.
+
+   Pickups size their collision box around everything inside `Mesh`.
+4. **Move `Muzzle`** to the end of the barrel. The flash light sits there.
+5. Optionally set **Shot Sound** to an audio file.
+6. **Copy `scenes/items/pistol.tres`** (for example to `rifle.tres`), set
    **Display Name**, point **Held Scene** at the new scene, and set
    **Max Throw Damage**.
-6. Place it in a level with an `ItemSpawnPoint` (see below).
+7. Place it in a level with an `ItemSpawnPoint` (see below).
+
+The same works for melee weapons: `scenes/items/bat.tscn` uses the pack's
+baseball bat model as its `Mesh`.
+
+**Models in the packs:** the only gun model is Mega Pack I's pistol
+(`assets/models/psx_mega_pack_1/Items & Weapons/pistol_mp_1.glb`, plus three
+variants `_1_1` to `_1_3`). There is no shotgun, rifle or sniper model, so the
+shotgun is still a placeholder box. Melee models are in
+`psx_mega_pack_2/Weapons & Tools/` (axe, machete, hammers, pipe, ...) and
+`psx_mega_pack_1/Items & Weapons/` (knife, sword, police baton, ...).
 
 ### The numbers (all on the `RangedWeapon` root node)
 
-| Setting | What it does | Shotgun |
-|---|---|---|
-| **Damage** | Damage per ray | 10 |
-| **Pellets** | Rays per shot. 1 for most guns, several for a shotgun | 8 |
-| **Spread Degrees** | Rays scatter up to this far from where you aim. 0 = perfectly accurate | 6 |
-| **Max Range** | How far a ray reaches, in metres | 50 |
-| **Fire Cooldown** | Seconds between shots | 0.9 |
-| **Automatic** | Hold the button to keep firing | off |
-| **Ammo Type** | Pistol / Rifle / Sniper / Shotgun | Shotgun |
-| **Magazine Size** | Rounds loaded at once | 6 |
-| **Reload Time** | Seconds for the whole magazine, or for one round if the next setting is on | 0.5 |
-| **Reload One At A Time** | Load one round at a time (shotgun style). Firing stops the reload | on |
-| **Shot Sound** | Optional sound everyone nearby hears | none |
+| Setting | What it does | Shotgun | Pistol |
+|---|---|---|---|
+| **Damage** | Damage per ray | 10 | 25 |
+| **Pellets** | Rays per shot. 1 for most guns, several for a shotgun | 8 | 1 |
+| **Spread Degrees** | Rays scatter up to this far from where you aim. 0 = perfectly accurate | 6 | 1 |
+| **Max Range** | How far a ray reaches, in metres | 50 | 80 |
+| **Fire Cooldown** | Seconds between shots | 0.9 | 0.25 |
+| **Automatic** | Hold the button to keep firing | off | off |
+| **Ammo Type** | Pistol / Rifle / Sniper / Shotgun | Shotgun | Pistol |
+| **Magazine Size** | Rounds loaded at once | 6 | 12 |
+| **Reload Time** | Seconds for the whole magazine, or for one round if the next setting is on | 0.5 | 1.4 |
+| **Reload One At A Time** | Load one round at a time (shotgun style). Firing stops the reload | on | off |
+| **Shot Sound** | Optional sound everyone nearby hears | none | none |
 
-Players have 100 health (the werewolf 200 at night), so a shotgun blast that
-lands all 8 pellets does 80.
+Players have 100 health (the werewolf 200 at night). A shotgun blast that
+lands all 8 pellets does 80. The pistol takes 4 hits to kill a human (8 for
+the werewolf at night).
 
 ---
 
@@ -97,8 +116,11 @@ ones built from a TrenchBroom map both work.
   and set **Ammo** to one of the `.tres` files in `scenes/items/ammo/`. Put it
   on the floor (the box models have their origin at the bottom).
 
-`test_level` has a test shotgun and three shotgun ammo boxes beside the ladder
-test tower: `Geometry/TestShotgun` and `Geometry/TestShotgunAmmo1`-`3`.
+`test_level` has test guns and ammo beside the ladder test tower:
+- `Geometry/TestShotgun` and `TestShotgunAmmo1`-`3`;
+- `Geometry/TestPistol` and `TestPistolAmmo1`-`2`.
+
+The bat still spawns from the TrenchBroom map's item spawns.
 
 ---
 
@@ -157,6 +179,18 @@ passed):**
 - **Client:** saw the muzzle flash and all 8 impact puffs. The dropped gun
   showed 5 shells on the client, and the client picked it up with those 5.
   The host then saw the client holding it with 5.
+
+**Pistol and bat models, headless (13 checks, all passed):**
+- **Pistol:**
+  - one shot deals 25;
+  - 12 shots empty it;
+  - an empty click starts a reload, which fills the whole magazine at once
+    after 1.4 s (not before) and takes 12 of the spare rounds.
+- **Bat:** the new model still hits for 25.
+- **Pickups:** the collision boxes fit the real models (pistol 0.04 × 0.18
+  × 0.27 m, bat about 0.1 × 0.4 × 1.2 m).
+- **First-person look:** rendered to check that the pistol and bat sit in the
+  lower right, pointing forward.
 
 **Not tested:**
 - automatic fire, since there's no automatic gun yet;

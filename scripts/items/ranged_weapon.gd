@@ -45,7 +45,7 @@ const IMPACT_TIME: float = 0.4
 @export_group("Effects")
 @export var shot_sound: AudioStream # Optional. Plays for everyone nearby.
 
-@onready var mesh: MeshInstance3D = $Mesh
+@onready var mesh: Node3D = $Mesh # A single mesh or a whole imported model
 @onready var muzzle_flash: OmniLight3D = $Muzzle/Flash
 @onready var cooldown_timer: Timer = $CooldownTimer
 @onready var reload_timer: Timer = $ReloadTimer

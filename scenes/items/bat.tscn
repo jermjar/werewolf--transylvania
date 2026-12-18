@@ -1,13 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://scripts/items/melee_weapon.gd" id="1_melee"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bat"]
-albedo_color = Color(0.55, 0.35, 0.2, 1)
-
-[sub_resource type="BoxMesh" id="BoxMesh_bat"]
-material = SubResource("StandardMaterial3D_bat")
-size = Vector3(0.08, 0.08, 0.8)
+[ext_resource type="PackedScene" uid="uid://cw7hy0d7fvuxd" path="res://assets/models/psx_mega_pack_2/Weapons & Tools/baseball_bat_mx_1.glb" id="2_model"]
 
 [node name="Bat" type="Node3D" unique_id=1520394817]
 script = ExtResource("1_melee")
@@ -15,9 +9,8 @@ damage = 25
 cooldown = 1.2
 reach = 2.5
 
-[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1630294718]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, -0.3, -0.6)
-mesh = SubResource("BoxMesh_bat")
+[node name="Mesh" parent="." unique_id=1630294718 instance=ExtResource("2_model")]
+transform = Transform3D(0, 0, 1, 0.2588, 0.9659, 0, -0.9659, 0.2588, 0, 0.3, -0.4, -0.3)
 
 [node name="RayCast3D" type="RayCast3D" parent="." unique_id=1102938475]
 enabled = false
