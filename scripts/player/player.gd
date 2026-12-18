@@ -59,6 +59,13 @@ var air_speed_cap: float = 30 * SOURCE_UNIT
 #   damage = (0.05 * (fall speed - 420)) ^ 1.75 * 2/3, for falls faster than 450
 # 450 is a fall of about 4.2 m. 7.5 m does ~31 damage, ~12.8 m kills.
 var safe_fall_speed: float = 450 * SOURCE_UNIT
+var takes_fall_damage: bool = true # Off while the werewolf is transformed
+
+# Multiplies how fast we run. Abilities use it to slow us down, e.g. the
+# werewolf while charging a leap. (Separate from speed, which the werewolf changes.)
+var speed_multiplier: float = 1.0
+# Set by launch(): we were just thrown, so skip ground friction for a frame, like a jump
+var _was_launched: bool = false
 
 # Crouching works like in Source games. On the ground your head comes down.
 # In the air your feet come up instead (a crouch jump), which lets you reach
@@ -172,6 +179,12 @@ func _physics_process(delta: float) -> void:
 		# moment you land is how bunny hopping keeps its speed.
 		on_ground = false
 
+	# Thrown by launch() since last frame: we're leaving the ground, so no
+	# friction this frame either (it would eat part of the launch)
+	if _was_launched:
+		_was_launched = false
+		on_ground = false
+
 	# After the jump, so the jump's first frame falls a little too, as in Source
 	if not on_ground:
 		velocity.y -= gravity * delta
@@ -181,6 +194,7 @@ func _physics_process(delta: float) -> void:
 
 	var wish_direction: Vector3 = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	var wish_speed: float = speed * crouch_speed_multiplier if is_crouching and on_ground else speed
+	wish_speed *= speed_multiplier
 
 	if on_ground:
 		_apply_friction(delta)
@@ -266,9 +280,19 @@ func _climb_ladder() -> void:
 		# W while facing away from the ladder: step away from it and let go
 		velocity -= wall_direction * climb_speed * 0.5
 
+# Throws us with this velocity, replacing our current one. Used by abilities
+# like the werewolf's leap. Lets go of any ladder we're on.
+# Our own machine only: our position is shared with everyone as usual.
+func launch(new_velocity: Vector3) -> void:
+	Log.debug("Player.launch()")
+	velocity = new_velocity
+	_was_launched = true
+	ladder_regrab_timer = LADDER_REGRAB_TIME # So the ladder doesn't catch us straight away
+
 # Called when we land. Damages us if we fell fast enough (see safe_fall_speed).
 func _take_fall_damage(fall_speed: float) -> void:
 	Log.debug("Player._take_fall_damage()")
+	if not takes_fall_damage: return
 	if fall_speed <= safe_fall_speed: return
 	var fall_speed_units: float = fall_speed / SOURCE_UNIT
 	var damage: int = floori(pow(0.05 * (fall_speed_units - 420.0), 1.75) * 2.0 / 3.0)

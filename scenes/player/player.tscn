@@ -114,8 +114,9 @@ unique_name_in_owner = true
 item_holder = NodePath("../CameraController/Camera3D")
 fists = NodePath("../CameraController/Camera3D/Fists")
 
-[node name="WerewolfComponent" parent="." unique_id=1123847569 node_paths=PackedStringArray("claws") instance=ExtResource("8_werewolf")]
+[node name="WerewolfComponent" parent="." unique_id=1123847569 node_paths=PackedStringArray("claws", "leap_charge_bar") instance=ExtResource("8_werewolf")]
 claws = NodePath("../CameraController/Camera3D/Claws")
+leap_charge_bar = NodePath("../HUD/LeapChargeBar")
 
 [node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=240302807]
 replication_config = SubResource("SceneReplicationConfig_dovo2")
@@ -152,6 +153,24 @@ theme_override_font_sizes/font_size = 28
 text = "+"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="LeapChargeBar" type="ProgressBar" parent="HUD"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = 30.0
+offset_right = 60.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+max_value = 1.0
+step = 0.0
+show_percentage = false
 
 [node name="Hotbar" type="HBoxContainer" parent="HUD" unique_id=1172635948 node_paths=PackedStringArray("inventory")]
 visible = false
